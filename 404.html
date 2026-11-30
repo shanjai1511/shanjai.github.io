@@ -1,127 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <script>try { var t = localStorage.getItem('sr_theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>404: Page Not Found | Shanjai R</title>
     <meta name="robots" content="noindex, follow">
-    <link rel="icon" href="assets/me/n.png">
-    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
-    <link rel="manifest" href="manifest.json">
+    <!-- Root-absolute paths: GitHub Pages serves this file for missing URLs at any depth -->
+    <link rel="icon" href="/assets/me/n.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+    <link rel="manifest" href="/manifest.json">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles/cookie-consent.css">
-    <link rel="stylesheet" href="styles/sticky-cta.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="stylesheet" href="/styles/home.css">
+    <link rel="stylesheet" href="/styles/cookie-consent.css">
+    <link rel="stylesheet" href="/styles/sticky-cta.css">
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: 'Inter', sans-serif;
-            background: #FFFFFF;
-            color: #14213D;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            background-image: radial-gradient(rgba(20,33,61,0.05) 1px, transparent 1px);
-            background-size: 26px 26px;
-            overflow: hidden;
-        }
-        .orb {
-            position: fixed; border-radius: 50%;
-            filter: blur(140px); pointer-events: none; z-index: 0;
-        }
-        .orb-1 { top: -10%; left: -5%; width: 500px; height: 500px; background: #14213D; opacity: 0.06; }
-        .orb-2 { bottom: -10%; right: -5%; width: 600px; height: 600px; background: #14213D; opacity: 0.05; }
-
-        .wrap { position: relative; z-index: 1; max-width: 500px; padding: 2rem; }
-
-        .err-code {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 9rem;
-            font-weight: 600;
-            line-height: 1;
-            background: linear-gradient(135deg, #14213D, #6B84AC, #14213D);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            margin-bottom: 0.5rem;
-            animation: glitch 3s ease-in-out infinite;
-        }
-        @keyframes glitch {
-            0%, 90%, 100% { transform: translate(0); }
-            92% { transform: translate(-3px, 1px); }
-            94% { transform: translate(3px, -1px); }
-            96% { transform: translate(-2px, 2px); }
-        }
-
-        h1 { font-family: 'Cormorant Garamond', serif; font-size: 1.9rem; font-weight: 600; margin-bottom: 1rem; }
-
-        p {
-            color: #5C6470; line-height: 1.75;
-            font-size: 0.95rem; margin-bottom: 2rem;
-        }
-
-        .btn {
-            display: inline-flex; align-items: center; gap: 0.5rem;
-            background: #14213D; color: #FFFFFF;
-            font-family: 'Inter', sans-serif;
-            font-weight: 700; font-size: 0.9rem;
-            padding: 0.9rem 2rem; border-radius: 10px;
-            text-decoration: none;
-            transition: box-shadow 0.2s, transform 0.2s;
-        }
-        .btn:hover {
-            box-shadow: 0 8px 30px rgba(20,33,61,0.35);
-            transform: translateY(-2px);
-        }
-
-        .sig {
-            margin-top: 2.5rem;
-            font-size: 0.75rem; color: #5C6470;
-        }
-        .sig a { color: #14213D; text-decoration: none; }
-        .sig a:hover { text-decoration: underline; }
-
-        .pipeline {
-            display: flex; align-items: center; justify-content: center;
-            gap: 0.5rem; margin: 2rem 0;
-            font-size: 0.75rem; color: #5C6470;
-            font-family: monospace;
-        }
-        .pipe-step { padding: 0.3rem 0.65rem; border: 1px solid rgba(20,33,61,0.18); border-radius: 6px; }
-        .pipe-arrow { color: #14213D; }
-        .pipe-err { border-color: rgba(211,47,47,0.4); color: #D32F2F; }
+        .nf { min-height: calc(100vh - var(--nav-h)); display: grid; place-items: center; padding: 48px 0 96px; text-align: center; }
+        .nf-code { font-family: var(--font-mono); font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+        .nf h1 { margin-top: .9rem; font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 700; letter-spacing: -0.035em; }
+        .nf p { margin: 1rem auto 0; max-width: 30rem; color: var(--muted); font-size: 1.02rem; }
+        .nf .flow { justify-content: center; margin-top: 1.75rem; }
+        .nf .flow .err { color: #D03B3B; border-color: rgba(208,59,59,.35); background: rgba(208,59,59,.06); }
+        .nf-actions { margin-top: 2rem; display: flex; gap: .75rem; justify-content: center; flex-wrap: wrap; }
     </style>
 </head>
 <body>
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-
-    <div class="wrap">
-        <div class="err-code">404</div>
-        <h1>Lost in the data pipeline 🔍</h1>
-        <p>This page doesn't exist, but that's okay. Even the best scraping pipelines hit a 404 sometimes. Let's get you back on track.</p>
-
-        <div class="pipeline">
-            <span class="pipe-step">Request</span>
-            <span class="pipe-arrow">→</span>
-            <span class="pipe-step">Router</span>
-            <span class="pipe-arrow">→</span>
-            <span class="pipe-step pipe-err">404 ✗</span>
+    <header class="site-header is-scrolled">
+        <div class="wrap header-inner">
+            <a href="/" class="brand" aria-label="Shanjai R, home"><span class="brand-mark">SR</span><span class="brand-name">Shanjai R</span></a>
+            <a href="/#contact" class="btn btn-primary btn-sm">Get in touch</a>
         </div>
+    </header>
 
-        <a href="/" class="btn">← Back to Portfolio</a>
+    <main class="nf">
+        <div class="wrap">
+            <p class="nf-code">Error 404</p>
+            <h1>Lost in the data pipeline</h1>
+            <p>This page doesn't exist. Even the best scraping pipelines hit a 404 sometimes. Let's get you back on track.</p>
+            <div class="flow" aria-hidden="true"><span>Request</span><i class="lni lni-chevron-right"></i><span>Router</span><i class="lni lni-chevron-right"></i><span class="err">404</span></div>
+            <div class="nf-actions">
+                <a href="/" class="btn btn-primary"><i class="lni lni-arrow-left"></i> Back to home</a>
+                <a href="/projects/index.html" class="btn btn-secondary">View my work</a>
+            </div>
+        </div>
+    </main>
 
-        <p class="sig"><a href="/">Shanjai R</a> · Data Scientist</p>
-    </div>
-    <script>window.CB_ROOT = "";</script>
-    <script src="scripts/chatbot-data.js"></script>
-    <script src="scripts/chatbot.js"></script>
-    <script src="scripts/cookie-consent.js"></script>
-    <script src="scripts/sticky-cta.js"></script>
+    <script>window.CB_ROOT = "/";</script>
+    <script src="/scripts/chatbot-data.js"></script>
+    <script src="/scripts/chatbot.js"></script>
+    <script src="/scripts/cookie-consent.js"></script>
+    <script src="/scripts/sticky-cta.js"></script>
 </body>
 </html>

@@ -992,3 +992,54 @@ body.jrnl{
   .jrnl-search-overlay{ padding: 0; }
   .jrnl-search-panel{ max-width: 100%; min-height: 100vh; border: none; }
 }
+
+/* ═══════════════════════════════════════════════════════
+   2026 refresh: match the main site (styles/home.css).
+   Override layer; the original rules above are untouched.
+   ═══════════════════════════════════════════════════════ */
+:root{
+  --bg:        #FAFAF9;
+  --bg-alt:    #F3F4F3;
+  --ink:       #0E1726;
+  --ink-soft:  #5B6472;
+  --ink-faint: #8A93A0;
+  --line:      rgba(14,23,38,0.09);
+  --line-strong: rgba(14,23,38,0.18);
+  --headline: 'Inter', -apple-system, 'Segoe UI', sans-serif;
+  --serif:    'Inter', -apple-system, 'Segoe UI', sans-serif;
+  --mono:     'JetBrains Mono', ui-monospace, monospace;
+  --accent:   #2552D0;
+}
+body.jrnl{ line-height: 1.7; }
+
+/* Headlines: bold sans, tight tracking, no decorative italics */
+.jrnl-about h1, .jrnl-about h2, .jrnl-article-body h2, .jrnl-article-body h3,
+.jrnl-article-head h1, .jrnl-article-nav h4, .jrnl-card h3, .jrnl-hero-body h1,
+.jrnl-list-row h3, .jrnl-more h2, .jrnl-more-item h3, .jrnl-numitem h3,
+.jrnl-page-head h1, .jrnl-search-result h3, .jrnl-section-head h2, .jrnl-topic-cell h3{
+  font-weight: 700; letter-spacing: -0.025em; font-style: normal;
+}
+.jrnl-article-head h1, .jrnl-hero-body h1, .jrnl-page-head h1, .jrnl-about h1{ letter-spacing: -0.035em; line-height: 1.1; }
+.jrnl-pullquote p, .jrnl-hero-media .jrnl-media-label span, .jrnl-article-hero-media span{
+  font-weight: 600; letter-spacing: -0.02em; font-style: normal;
+}
+
+/* Small uppercase labels: monospace accent, like the homepage eyebrows */
+.eyebrow, .jrnl-casegrid .k, .jrnl-article-nav .dir, .jrnl-section-head .jrnl-view-all, .jrnl-footer-col h4{
+  font-family: var(--mono); letter-spacing: .1em; font-weight: 500; color: var(--accent);
+}
+
+/* Header: SR mark + normal-case nav */
+.jrnl-header{ background: rgba(250,250,249,0.85); backdrop-filter: saturate(180%) blur(14px); -webkit-backdrop-filter: saturate(180%) blur(14px); }
+.jrnl-wordmark{ display: inline-flex; align-items: center; gap: .6rem; font-size: 1rem; font-weight: 700; letter-spacing: -0.02em; }
+.jrnl-wordmark .sr-mark{ width: 32px; height: 32px; border-radius: 9px; background: #0E1726; color: #FAFAF9; display: inline-grid; place-items: center; font-size: .78rem; font-weight: 700; letter-spacing: 0; }
+.jrnl-nav{ text-transform: none; letter-spacing: 0; font-size: .9rem; font-weight: 500; gap: 22px; }
+.jrnl-mobile-nav a{ font-weight: 600; letter-spacing: -0.01em; }
+.jrnl-footer-word{ font-weight: 700; letter-spacing: -0.02em; }
+.jrnl-filters button, .jrnl-menu-btn, .jrnl-search-field button{ letter-spacing: .02em; border-radius: 8px; }
+
+/* Dark media panels: deep navy, rounded like homepage cards */
+.jrnl-hero-media, .jrnl-article-hero-media{ background: #0E1726; border-radius: 18px; overflow: hidden; }
+.jrnl-card-media{ border-radius: 14px; overflow: hidden; }
+.jrnl-topic-cell, .jrnl-card{ border-radius: 14px; }
+.jrnl a:not([class]):hover{ color: var(--accent); }

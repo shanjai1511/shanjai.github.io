@@ -254,3 +254,26 @@ a:hover { color: var(--accent); }
   .post-header h1 { font-size: 1.8rem; }
   body { font-size: 16px; }
 }
+
+/* ═══════════════════════════════════════════════════════
+   2026 refresh: match the main site (styles/home.css).
+   ═══════════════════════════════════════════════════════ */
+:root{
+  --bg: #FAFAF9; --bg-elevated: #FFFFFF;
+  --text: #0E1726; --text-dim: #5B6472; --text-faint: #8A93A0;
+  --border: rgba(14,23,38,0.10);
+  --accent: #2552D0; --accent-dim: #4A6FE0;
+  --serif: 'Inter', -apple-system, 'Segoe UI', sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg: #0A0E15; --bg-elevated: #111722;
+    --text: #F1F4F8; --text-dim: #9AA4B2; --text-faint: #6E7886;
+    --border: rgba(255,255,255,0.10);
+    --accent: #86A6FF; --accent-dim: #A9C0FF;
+  }
+}
+h1, h2, h3{ font-weight: 700 !important; letter-spacing: -0.025em; font-style: normal; }
+.site-title{ display: inline-flex; align-items: center; gap: .6rem; font-family: 'Inter', sans-serif; font-weight: 700; letter-spacing: -0.02em; font-style: normal; }
+.site-title span{ color: inherit; font-style: normal; }
+.site-title .sr-mark{ width: 30px; height: 30px; border-radius: 8px; background: var(--text); color: var(--bg); display: inline-grid; place-items: center; font-size: .74rem; letter-spacing: 0; }
