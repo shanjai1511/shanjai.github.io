@@ -121,18 +121,46 @@
         return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     }
 
+    // Crude singular/plural folding so "skill" matches "skills", "project"
+    // matches "projects", "studies" matches "study". Applied identically to
+    // the question and the keywords, so odd stems ("this" -> "thi") are harmless.
+    function stem(w) {
+        if (w.length > 4 && w.endsWith("ies")) return w.slice(0, -3) + "y";
+        if (w.length > 3 && w.endsWith("s") && !w.endsWith("ss")) return w.slice(0, -1);
+        return w;
+    }
+
+    function normalize(s) {
+        return String(s).toLowerCase()
+            .replace(/[‘’]/g, "'")
+            .replace(/'s\b/g, "")          // "Shanjai's" -> "shanjai"
+            .replace(/[a-z]+/g, stem);
+    }
+
+    function keywordRegex(kw) {
+        return new RegExp("\\b" + escapeRegex(normalize(kw)) + "\\b");
+    }
+
+    // Precompile once. Keywords listed under `weak` only score 1 point - used
+    // for the name "shanjai", which appears in many questions about other
+    // topics ("What are Shanjai's skills?") and must not outrank them.
+    const COMPILED = TOPICS.map(topic => ({
+        topic,
+        strong: (topic.keywords || []).map(kw => ({ re: keywordRegex(kw), weight: kw.length })),
+        weak: (topic.weak || []).map(kw => ({ re: keywordRegex(kw), weight: 1 })),
+    }));
+
     // Word-boundary matching, not plain substring search - a naive .includes()
     // check would match "yo" (a greeting keyword) inside the word "you", or
     // "hi" inside "which", firing on nearly every question. \b anchors each
     // keyword (single word or multi-word phrase) to real word edges instead.
     function matchTopic(text) {
-        const lower = text.toLowerCase();
+        const norm = normalize(text);
         let best = null, bestScore = 0;
-        TOPICS.forEach(topic => {
+        COMPILED.forEach(({ topic, strong, weak }) => {
             let score = 0;
-            topic.keywords.forEach(kw => {
-                const re = new RegExp("\\b" + escapeRegex(kw.toLowerCase()) + "\\b");
-                if (re.test(lower)) score += kw.length; // longer/more-specific keyword hits count more
+            strong.concat(weak).forEach(k => {
+                if (k.re.test(norm)) score += k.weight; // longer/more-specific keyword hits count more
             });
             if (score > bestScore) { bestScore = score; best = topic; }
         });

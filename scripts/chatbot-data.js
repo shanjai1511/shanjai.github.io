@@ -12,13 +12,14 @@
     const CB_TOPICS = [
         {
             id: "about",
-            keywords: ["who are you", "who is shanjai", "yourself", "you are", "shanjai", "introduce yourself", "bio", "your intro"],
+            keywords: ["who are you", "who is shanjai", "about shanjai", "yourself", "introduce yourself", "bio", "your intro", "tell me about you"],
+            weak: ["shanjai"],
             answer: "I'm Shanjai R, a Data Scientist working at the intersection of data, engineering and analytics - with a production engineering foundation underneath it. My current focus is E-commerce & Market Intelligence. I work where messy data meets real-world systems.",
             links: [{ label: "Read About", href: "about/index.html" }],
         },
         {
             id: "role",
-            keywords: ["role", "job", "work at", "company", "employer", "current job", "position", "promptcloud", "42signals", "42 signals", "what do you do"],
+            keywords: ["role", "job", "work at", "company", "employer", "current job", "position", "promptcloud", "42signals", "42 signals", "what do you do", "work", "working", "where do you work", "employed", "designation", "title"],
             answer: "I'm a Software Engineer II at PromptCloud / 42Signals (42Signals is PromptCloud's e-commerce intelligence product). I work across data engineering, analytics and e-commerce intelligence - turning raw marketplace and web data into systems that support business decisions.",
             links: [{ label: "See Experience", href: "index.html#experience" }],
         },
@@ -35,13 +36,13 @@
         },
         {
             id: "education",
-            keywords: ["education", "educational background", "academic background", "degree", "college", "university", "study", "studied", "studying", "bits", "pilani", "mtech", "m.tech", "btech", "b.tech", "cgpa", "school"],
+            keywords: ["education", "educational background", "academic background", "degree", "college", "university", "study", "studied", "studying", "bits", "pilani", "mtech", "m.tech", "btech", "b.tech", "cgpa", "gpa", "school", "qualification", "graduate", "graduated", "masters", "bachelors"],
             answer: "I'm currently pursuing an M.Tech in Data Science and Engineering at BITS Pilani (Oct 2025 – Aug 2027, WILP - Work Integrated Learning Programme, current CGPA 8.58). Before that, I completed a B.Tech in Information Technology at Sri Shakthi Institute of Engineering and Technology (Nov 2020 – Apr 2024), graduating with 8.58 CGPA, First Class with Distinction.",
             links: [{ label: "See Education", href: "index.html#skills" }],
         },
         {
             id: "skills",
-            keywords: ["skills", "tech stack", "technologies", "technology", "tools", "tool", "programming languages", "python", "sql", "machine learning", "programming", "stack"],
+            keywords: ["skills", "tech stack", "technologies", "technology", "tools", "tool", "programming languages", "python", "sql", "machine learning", "programming", "stack", "skill set", "skillset", "strength", "strengths", "expertise", "good at", "proficient", "familiar with", "experience with", "docker", "pandas", "numpy", "elasticsearch", "rabbitmq", "javascript", "git", "linux", "beautifulsoup", "xpath"],
             answer: "My core stack: Python, Pandas, NumPy, SQL/MySQL, ETL & data pipelines, Elasticsearch, RabbitMQ and distributed processing on the engineering side; Machine Learning, LLMs, LangChain, Hugging Face and OpenAI on the ML/AI side; plus Git, Linux, Docker, JavaScript and web-scraping tools like XPath and BeautifulSoup.",
             links: [{ label: "Technical Toolbox", href: "index.html#skills" }],
         },
@@ -59,31 +60,31 @@
         },
         {
             id: "competitor-intelligence",
-            keywords: ["competitor intelligence", "competitor analysis", "competitor engine", "competitor discovery"],
+            keywords: ["competitor intelligence", "competitor analysis", "competitor engine", "competitor discovery", "competitor", "competitors"],
             answer: "The Competitor Intelligence Engine is a product-level system that identifies and ranks marketplace competitors using product names, inferred brands, categories, pricing and similarity signals - turning a manual, easily-outdated competitor list into a continuously updated one.",
             links: [{ label: "Read the Case Study", href: "competitor-intelligence.html" }],
         },
         {
             id: "price-intelligence",
-            keywords: ["price intelligence", "revenue leakage", "pricing discrepancies", "map violation"],
+            keywords: ["price intelligence", "revenue leakage", "pricing discrepancies", "map violation", "price", "pricing", "pricing project", "price project", "price monitoring", "discounting"],
             answer: "Price Intelligence & Revenue Leakage Detection is a marketplace pricing intelligence workflow designed to identify meaningful price discrepancies - like MAP violations and unauthorized discounting - while reducing noise from irrelevant or low-value data fields.",
             links: [{ label: "Read the Case Study", href: "price-intelligence.html" }],
         },
         {
             id: "search-intelligence",
-            keywords: ["search intelligence", "brand visibility", "keyword ranking", "share of search"],
+            keywords: ["search intelligence", "brand visibility", "keyword ranking", "share of search", "search ranking", "search project", "seo"],
             answer: "Search Intelligence & Brand Visibility Analytics is a search-performance intelligence system covering keyword rankings, brand visibility, competitor movement, rank distribution and product-level performance.",
             links: [{ label: "Read the Case Study", href: "search-intelligence.html" }],
         },
         {
             id: "product-matching",
-            keywords: ["product matching", "digital shelf", "cross market", "fashion retail"],
+            keywords: ["product matching", "digital shelf", "cross market", "fashion retail", "matching", "matching project"],
             answer: "The Automated Product Matching Pipeline connects products across marketplaces using product attributes and similarity signals to improve cross-market analysis - built for a fashion retail client's digital shelf analytics.",
             links: [{ label: "Read the Case Study", href: "product-matching.html" }],
         },
         {
             id: "web-scraping",
-            keywords: ["web scraping", "scraping pipeline", "modular pipeline", "url collection"],
+            keywords: ["web scraping", "scraping pipeline", "modular pipeline", "url collection", "scraping", "scraper", "crawler", "crawling"],
             answer: "The Modular Web Scraping Pipeline handles URL collection, fetching and rule-based extraction using Python, YAML, MySQL, CSV and web-parsing components - it's the engineering foundation this whole career has been built on.",
             links: [{ label: "Read the Case Study", href: "web-scraping-pipeline.html" }],
         },
@@ -95,7 +96,7 @@
         },
         {
             id: "playground",
-            keywords: ["playground", "experiment", "experiments", "demo", "demos", "interactive", "try"],
+            keywords: ["playground", "experiment", "experiments", "demo", "demos", "interactive", "try it", "tools to try"],
             answer: "The Playground is a set of 22 interactive, genuinely-working demos across 5 domains - E-commerce Intelligence, Data Cleaning & Quality, Data Analytics, AI & Machine Learning, and Engineering & Systems. Everything runs client-side in your browser - upload a CSV, pick a brand, move a slider - real computation, not a mockup.",
             links: [{ label: "Open the Playground", href: "playground/index.html" }],
         },
@@ -137,7 +138,7 @@
         },
         {
             id: "location",
-            keywords: ["located", "based", "where are you", "location", "city", "coimbatore"],
+            keywords: ["located", "based in", "where are you", "location", "city", "coimbatore", "where do you live", "live in", "from where", "where are you from", "hometown", "india"],
             answer: "I'm based in Coimbatore, India.",
         },
         {
@@ -152,7 +153,7 @@
         },
         {
             id: "availability",
-            keywords: ["available", "hiring", "opportunities", "open to work", "freelance", "job opening"],
+            keywords: ["available", "hiring", "opportunities", "open to work", "freelance", "job opening", "relocate", "relocation", "remote", "open to", "notice period", "join"],
             answer: "I'm currently available for opportunities - that status is shown right on the homepage. The best way to start a conversation is email or LinkedIn.",
             links: [{ label: "Contact", href: "index.html#contact" }],
         },
@@ -164,7 +165,7 @@
         },
         {
             id: "salary",
-            keywords: ["salary", "rate", "pay", "compensation", "cost", "pricing", "charge", "quote", "budget"],
+            keywords: ["salary", "your rate", "hourly rate", "day rate", "pay", "compensation", "ctc", "expected ctc", "how much do you charge", "do you charge", "your fee", "fees", "budget"],
             answer: "That's not something I've put on the site - best to raise it directly over email or LinkedIn.",
             links: [
                 { label: "Email", href: "mailto:shanjai1511@gmail.com", external: true },
