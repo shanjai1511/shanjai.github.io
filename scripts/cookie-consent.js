@@ -25,6 +25,7 @@
                 ad_personalization: "granted",
             });
         }
+        if (typeof window.loadMixpanel === "function" && !window.mixpanel) window.loadMixpanel();
         if (window.mixpanel && typeof window.mixpanel.opt_in_tracking === "function") {
             window.mixpanel.opt_in_tracking();
         }

@@ -12,10 +12,8 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
     <link rel="manifest" href="/manifest.json">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/styles/fonts.css">
     <link rel="stylesheet" href="/styles/home.css">
     <link rel="stylesheet" href="/styles/cookie-consent.css">
     <link rel="stylesheet" href="/styles/sticky-cta.css">
@@ -25,14 +23,14 @@
         .nf h1 { margin-top: .9rem; font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 700; letter-spacing: -0.035em; }
         .nf p { margin: 1rem auto 0; max-width: 30rem; color: var(--muted); font-size: 1.02rem; }
         .nf .flow { justify-content: center; margin-top: 1.75rem; }
-        .nf .flow .err { color: #D03B3B; border-color: rgba(208,59,59,.35); background: rgba(208,59,59,.06); }
+        .nf .flow .err { color: light-dark(#B52F2F, #F08080); border-color: rgba(208,59,59,.35); background: rgba(208,59,59,.06); }
         .nf-actions { margin-top: 2rem; display: flex; gap: .75rem; justify-content: center; flex-wrap: wrap; }
     </style>
 </head>
 <body>
     <header class="site-header is-scrolled">
         <div class="wrap header-inner">
-            <a href="/" class="brand" aria-label="Shanjai R, home"><span class="brand-mark">SR</span><span class="brand-name">Shanjai R</span></a>
+            <a href="/" class="brand"><span class="brand-mark" aria-hidden="true">SR</span><span class="brand-name">Shanjai R</span></a>
             <a href="/#contact" class="btn btn-primary btn-sm">Get in touch</a>
         </div>
     </header>

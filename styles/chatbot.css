@@ -9,7 +9,7 @@
     --radius-lg: 12px; --radius-md: 8px;
     --shadow-md: 0 8px 24px rgba(14,23,38,.10); --shadow-hover: 0 18px 48px rgba(14,23,38,.14);
     --ease: cubic-bezier(.2,.8,.2,1); --transition: all .25s cubic-bezier(.2,.8,.2,1);
-    font-family: 'Inter', -apple-system, 'Segoe UI', sans-serif;
+    font-family: 'Inter', 'Inter Fallback', -apple-system, 'Segoe UI', sans-serif;
 }
 .cb-panel *, .cb-toggle * { box-sizing: border-box; }
 .cb-panel p { margin: 0; }
@@ -25,7 +25,7 @@
 .cb-toggle:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
 .cb-toggle:focus-visible { outline: 2px solid var(--accent-gold); outline-offset: 3px; }
 
-.cb-panel { position: fixed; bottom: calc(2rem + 68px); left: 2rem; width: 360px; max-width: calc(100vw - 2.5rem); height: 620px; max-height: calc(100vh - 8rem); background: var(--bg-primary); border: 1px solid var(--glass-border); border-radius: var(--radius-lg); box-shadow: 0 20px 60px rgba(10,20,40,0.22); display: flex; flex-direction: column; z-index: 951; opacity: 0; transform: translateY(16px) scale(0.98); pointer-events: none; transition: opacity 0.25s var(--ease), transform 0.25s var(--ease); overflow: hidden; }
+.cb-panel { position: fixed; bottom: calc(2rem + 68px); left: 2rem; width: 360px; max-width: calc(100vw - 2.5rem); height: 620px; max-height: calc(100vh - 8rem); background: var(--bg-primary); border: 1px solid var(--glass-border); border-radius: var(--radius-lg); box-shadow: 0 20px 60px rgba(10,20,40,0.22); display: flex; flex-direction: column; z-index: 951; opacity: 0; visibility: hidden; transform: translateY(16px) scale(0.98); pointer-events: none; transition: opacity 0.25s var(--ease), transform 0.25s var(--ease), visibility 0.25s; overflow: hidden; }
 
 /* On Playground pages the sidebar already owns the left 240px column
    (desktop only - it's an off-screen drawer on mobile) - shift the
@@ -34,7 +34,7 @@
     body.pg-page .cb-toggle { left: calc(240px + 1.5rem); }
     body.pg-page .cb-panel { left: calc(240px + 1.5rem); }
 }
-.cb-panel.is-open { opacity: 1; transform: translateY(0) scale(1); pointer-events: auto; }
+.cb-panel.is-open { opacity: 1; visibility: visible; transform: translateY(0) scale(1); pointer-events: auto; }
 
 .cb-header { display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.25rem; border-bottom: 1px solid var(--glass-border); background: var(--bg-secondary); flex-shrink: 0; }
 .cb-header-info { display: flex; align-items: center; gap: 0.75rem; }

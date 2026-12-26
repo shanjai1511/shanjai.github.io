@@ -13,14 +13,13 @@
             'ad_user_data': 'denied',
             'ad_personalization': 'denied'
         });
-        gtag('config', 'UA-177242401-1');
         gtag('config', 'G-QSSV85L7QK');
     </script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Automated Product Matching Pipeline | Shanjai R</title>
-    <meta name="description" content="A product matching pipeline reconciling listings across fashion retailers despite inconsistent titles, images, and attributes. Client work at PromptCloud / 42Signals." />
+    <title>E-commerce Product Matching: Automated Cross-Platform SKU Matching | Shanjai R</title>
+    <meta name="description" content="Explore automated e-commerce product matching across marketplaces using product attributes, search discovery and similarity-based matching.">
     <link rel="icon" href="assets/me/n.png">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
@@ -32,19 +31,17 @@
 
     <meta property="og:type"        content="website">
     <meta property="og:url"         content="https://shanjai.in/product-matching.html">
-    <meta property="og:title"       content="Automated Product Matching Pipeline">
-    <meta property="og:description" content="Reconciling product listings across fashion retailers despite inconsistent titles, images, and attributes.">
+    <meta property="og:title"       content="E-commerce Product Matching: Automated Cross-Platform SKU Matching">
+    <meta property="og:description" content="Explore automated e-commerce product matching across marketplaces using product attributes, search discovery and similarity-based matching.">
     <meta property="og:image"       content="https://shanjai.in/assets/og-preview.png">
 
     <meta name="twitter:card"        content="summary_large_image">
-    <meta name="twitter:title"       content="Automated Product Matching Pipeline">
-    <meta name="twitter:description" content="Matching the same product across competing fashion retailers.">
+    <meta name="twitter:title"       content="E-commerce Product Matching: Automated Cross-Platform SKU Matching">
+    <meta name="twitter:description" content="Explore automated e-commerce product matching across marketplaces using product attributes, search discovery and similarity-based matching.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles/fonts.css">
     <link rel="stylesheet" href="styles/styles.css">
     <link rel="stylesheet" href="styles/cookie-consent.css">
     <link rel="stylesheet" href="styles/sticky-cta.css">
@@ -53,10 +50,45 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "CreativeWork",
-      "name": "Automated Product Matching Pipeline",
-      "author": { "@type": "Person", "name": "Shanjai R", "url": "https://shanjai.in/" },
-      "description": "A product matching pipeline reconciling listings across fashion retailers despite inconsistent titles, images, and attributes."
+      "@type": "TechArticle",
+      "headline": "E-commerce Product Matching: Automated Cross-Platform SKU Matching",
+      "description": "Explore automated e-commerce product matching across marketplaces using product attributes, search discovery and similarity-based matching.",
+      "image": "https://shanjai.in/assets/og-preview.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://shanjai.in/#person",
+        "name": "Shanjai R",
+        "url": "https://shanjai.in/"
+      },
+      "datePublished": "2026-08-15",
+      "dateModified": "2026-12-25",
+      "mainEntityOfPage": "https://shanjai.in/product-matching.html"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanjai.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Projects",
+          "item": "https://shanjai.in/projects/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Product Matching",
+          "item": "https://shanjai.in/product-matching.html"
+        }
+      ]
     }
     </script>
 </head>
@@ -162,7 +194,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="sara.html"                 class="mobile-link mobile-link--sub">Hire a Data Scientist</a></li>
@@ -198,7 +230,7 @@
 
         <section class="cs-hero fade-in-up">
             <span class="proj-status proj-status--muted">PromptCloud / 42Signals</span>
-            <h1>Automated Product Matching Pipeline</h1>
+            <h1>Automated E-commerce Product Matching Pipeline</h1>
             <p class="cs-hero-sub">Fashion Retail Client · Digital Shelf Analytics</p>
             <p class="cs-hero-lede">The same sneaker has a different title, a different photo, and a different SKU on every retailer's site. Comparing prices across them starts with solving that mismatch.</p>
             <div class="cs-hero-meta">
@@ -327,6 +359,106 @@
                 </div>
             </div>
             <p class="viz-source" style="margin-top:0.5rem;"><strong>Impact:</strong> 87% of the catalog matched automatically, cutting manual reconciliation effort by roughly 68% and turning approximate cross-retailer comparisons into ones a pricing or assortment team can actually trust.</p>
+        </section>
+
+        <section class="cs-narrative longform" id="how-it-works">
+            <h2 class="cs-section-title">Product Matching Explained</h2>
+            <p>The case study above covers what this pipeline did. This section covers the general problem: how product matching works, where it goes wrong and how to tell whether it's any good. The examples are illustrative, and the client's matching rules stay private.</p>
+            <nav class="lf-toc" aria-label="On this page">
+                <a href="#what">What it is</a>
+                <a href="#why-hard">Why it's difficult</a>
+                <a href="#titles">Title normalisation</a>
+                <a href="#attributes">Brand and attributes</a>
+                <a href="#candidates">Candidate discovery</a>
+                <a href="#scoring">Similarity scoring</a>
+                <a href="#errors">False positives and negatives</a>
+                <a href="#metrics">Precision and recall</a>
+                <a href="#review">Human validation</a>
+                <a href="#uses">Business applications</a>
+            </nav>
+
+            <h2 id="what">What is e-commerce product matching?</h2>
+            <p>Product matching decides whether two listings on different sites refer to the same product. In research it's a form of <em>entity resolution</em> or <em>record linkage</em>, a problem with a formal theory going back to <a href="https://doi.org/10.1080/01621459.1969.10501049" target="_blank" rel="noopener">Fellegi and Sunter in 1969</a>. Their framework sorts pairs into three groups: links, non-links and possible links that need a person. That third group is still the most useful idea in the field.</p>
+
+            <h2 id="why-hard">Why matching across marketplaces is difficult</h2>
+            <p>If every listing carried a correct global identifier such as a GTIN, this would be a database join. In practice identifiers are often missing, hidden or wrong, and each marketplace assigns its own. What's left is descriptive data that every seller writes differently.</p>
+            <ul>
+                <li><strong>The same product looks different.</strong> "Men's Classic Leather Sneaker - White" and "White Leather Trainers, Men" may be one shoe.</li>
+                <li><strong>Different products look the same.</strong> Two sneakers can differ by one word in the title and be separate models at separate prices.</li>
+                <li><strong>"Same" depends on the question.</strong> A price comparison may need the exact size and colour. An assortment comparison may only need the style.</li>
+            </ul>
+            <p>The last point should be settled before any code is written. Many disagreements about matching quality turn out to be disagreements about what counts as a match.</p>
+
+            <h2 id="titles">Product title normalisation</h2>
+            <p>Titles carry the most information and the most noise. Normalisation removes differences that don't matter while keeping the ones that do: consistent case and punctuation, standard units, expanded abbreviations, mapped synonyms and removed promotional text.</p>
+            <div class="lf-table"><table>
+                <caption>Illustrative example: two listings before and after normalisation</caption>
+                <thead><tr><th scope="col">Raw title</th><th scope="col">Normalised</th></tr></thead>
+                <tbody>
+                    <tr><td>Men's Classic Leather Sneaker - White</td><td>men classic leather sneaker white</td></tr>
+                    <tr><td>White Leather Trainers, Men (NEW ARRIVAL!)</td><td>men leather sneaker white</td></tr>
+                </tbody>
+            </table></div>
+            <p>The risk is going too far. Dropping "Pro", "Slim" or a pack size as noise makes two different products identical, and no later step can recover the distinction.</p>
+
+            <h2 id="attributes">Brand and attribute extraction</h2>
+            <p>Attributes do what overall text similarity can't: they rule a pair out. Two listings with 95% similar titles and different brands aren't a match. Brand is usually the strongest filter, followed by category, gender, colour, material and size.</p>
+            <p>Structured fields are more reliable than titles when they exist, but they need normalising too. One site's "Navy" is another's "Dark Blue". It also matters to separate <em>missing</em> from <em>different</em>. An unknown colour is an absence of evidence. A conflicting colour is evidence against the match.</p>
+
+            <h2 id="candidates">Candidate discovery</h2>
+            <p>Comparing every product with every listing doesn't scale. A 3,300-item list against 100,000 listings is 330 million comparisons, almost all of them pointless. So matching starts with an information retrieval step that finds a short list of plausible candidates for each product.</p>
+            <p>In this pipeline that's the search and discovery stage. It sets a hard ceiling on everything after it, because a correct listing that never becomes a candidate can never be matched. The AJIO chart above shows the effect: adding a secondary search raised matched URLs from 651 to 999. The gain came from searching in another place, not from a cleverer comparison.</p>
+
+            <h2 id="scoring">Similarity scoring</h2>
+            <p>Each candidate pair then gets a score. Common signals include:</p>
+            <ul>
+                <li><strong>Token overlap</strong> such as Jaccard or TF-IDF cosine similarity, which tolerates reordered words.</li>
+                <li><strong>Edit distance</strong>, which suits typos and model numbers and suits long titles poorly.</li>
+                <li><strong>Embeddings</strong>, which can place "trainers" near "sneakers" but may also place two neighbouring models close together.</li>
+                <li><strong>Attribute agreement</strong>, with conflicts weighted more heavily than gaps.</li>
+                <li><strong>Price</strong>, as a sanity check only. Price differences are often the thing being measured, so using price to decide matches hides the very cases you're looking for.</li>
+            </ul>
+            <p>No single signal is enough. A <a href="https://doi.org/10.14778/1920841.1920904" target="_blank" rel="noopener">2010 evaluation of entity resolution approaches</a> singled out product data from online shops as a task that conventional attribute similarity did not solve well enough. Later <a href="https://doi.org/10.1145/3183713.3196926" target="_blank" rel="noopener">work on deep learning for entity matching</a> found its clearest gains on textual and dirty data, with much less advantage on clean structured records. You can see how individual signals combine in the <a href="playground/ai/similarity-explorer/index.html">Similarity Explorer</a>.</p>
+
+            <h2 id="errors">False positives and false negatives</h2>
+            <p>A false positive links two different products. A false negative misses a real match. They're rarely equally bad. A missed match leaves a visible gap in a report. A false match produces a confident, wrong price comparison that someone may act on.</p>
+            <p>That's why this pipeline is built to say it isn't sure instead of guessing. The right balance depends on use: automated repricing calls for strict matching, while a list for an analyst to review can afford to be generous.</p>
+
+            <h2 id="metrics">Precision, recall and matching accuracy</h2>
+            <p>Three numbers get confused with one another:</p>
+            <div class="lf-table"><table>
+                <caption>Matching metrics and what they answer</caption>
+                <thead><tr><th scope="col">Metric</th><th scope="col">Question it answers</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">Match rate</th><td>What share of products got a match?</td></tr>
+                    <tr><th scope="row">Precision</th><td>Of the matches made, how many are correct?</td></tr>
+                    <tr><th scope="row">Recall</th><td>Of the matches that exist, how many were found?</td></tr>
+                </tbody>
+            </table></div>
+            <p>Match rate, the 87.0% reported above, is a measure of coverage. It isn't precision, and it shouldn't be read as accuracy: a system that matched everything to something would score 100%. Plain accuracy misleads too, because nearly all possible pairs are non-matches, so rejecting every pair would look almost perfect. Measuring precision and recall takes a labelled sample, ideally with extra weight on hard cases and small categories.</p>
+
+            <h2 id="review">Human validation</h2>
+            <p>People are most useful in the uncertain middle. High-confidence pairs can be accepted, clear conflicts rejected, and the rest sent for review with both listings and the disagreeing attributes side by side.</p>
+            <p>Two habits keep this honest. Review a random sample of the accepted matches as well, because confident mistakes never reach the uncertain queue. And keep every decision, since reviewed pairs become the labelled data that the next threshold change is tested against.</p>
+
+            <h2 id="uses">Business applications</h2>
+            <ul>
+                <li><strong>Price comparison and policy monitoring.</strong> <a href="price-intelligence.html">Price intelligence</a> depends on knowing that both prices belong to the same item.</li>
+                <li><strong>Competitor and assortment analysis.</strong> Matching shows what a rival also sells, and unmatched items show where the ranges differ. See the <a href="competitor-intelligence.html">Competitor Intelligence Engine</a>.</li>
+                <li><strong>Digital shelf tracking.</strong> <a href="search-intelligence.html">Search visibility</a> can only be compared across marketplaces when the product is the same on each.</li>
+                <li><strong>Catalogue cleanup.</strong> The same techniques find duplicates within one catalogue. The <a href="playground/data-quality/duplicate-detector/index.html">Duplicate Detector</a> shows this on sample data.</li>
+            </ul>
+        </section>
+
+        <section class="more-writing" aria-labelledby="related-reading">
+            <h2 class="cs-section-title" id="related-reading">Related Reading</h2>
+            <div class="more-writing-list">
+                <a href="price-intelligence.html">Price Intelligence &amp; Revenue Leakage Detection</a>
+                <a href="competitor-intelligence.html">Competitor Intelligence Engine</a>
+                <a href="what-ecommerce-data-taught-me.html">What Working With E-commerce Data Taught Me</a>
+                <a href="playground/ai/similarity-explorer/index.html">Similarity Explorer: see how product matching scores work</a>
+                <a href="playground/data-quality/duplicate-detector/index.html">Duplicate Detector: find near-duplicate records</a>
+            </div>
         </section>
 
         <section class="cs-cta fade-in-up">

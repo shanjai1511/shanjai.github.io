@@ -13,7 +13,6 @@
             'ad_user_data': 'denied',
             'ad_personalization': 'denied'
         });
-        gtag('config', 'UA-177242401-1');
         gtag('config', 'G-QSSV85L7QK');
     </script>
 
@@ -41,10 +40,8 @@
     <meta name="twitter:description" content="Tracking competitor pricing, assortment, and positioning across e-commerce marketplaces.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles/fonts.css">
     <link rel="stylesheet" href="styles/styles.css">
     <link rel="stylesheet" href="styles/cookie-consent.css">
     <link rel="stylesheet" href="styles/sticky-cta.css">
@@ -55,8 +52,34 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "Competitor Intelligence Engine",
-      "author": { "@type": "Person", "name": "Shanjai R", "url": "https://shanjai.in/" },
+      "author": { "@type": "Person", "@id": "https://shanjai.in/#person", "name": "Shanjai R", "url": "https://shanjai.in/" },
       "description": "A monitoring pipeline tracking competitor pricing, assortment, and positioning across e-commerce marketplaces."
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanjai.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Projects",
+          "item": "https://shanjai.in/projects/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Competitor Intelligence",
+          "item": "https://shanjai.in/competitor-intelligence.html"
+        }
+      ]
     }
     </script>
 </head>
@@ -162,7 +185,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="sara.html"                 class="mobile-link mobile-link--sub">Hire a Data Scientist</a></li>
@@ -271,6 +294,16 @@
                     <span class="cs-label">Impact</span>
                     <p>Competitive visibility becomes a dashboard a brand checks, rather than a project someone has to remember to run. The lesson generalizes: in any monitoring system, the unglamorous work of not lying to your users about data you're unsure of matters more than the flashy part of collecting it.</p>
                 </div>
+            </div>
+        </section>
+
+        <section class="more-writing" aria-labelledby="related-reading">
+            <h2 class="cs-section-title" id="related-reading">Related Reading</h2>
+            <div class="more-writing-list">
+                <a href="product-matching.html">Automated Product Matching Pipeline</a>
+                <a href="price-intelligence.html">Price Intelligence &amp; Revenue Leakage Detection</a>
+                <a href="why-dashboards-fail.html">Why Business Intelligence Dashboards Fail</a>
+                <a href="playground/ecommerce/competitor-explorer/index.html">Competitor Explorer: compare similar products</a>
             </div>
         </section>
 

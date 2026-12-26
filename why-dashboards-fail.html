@@ -18,8 +18,8 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Why Dashboards Fail Even When the Data Is Correct | Shanjai R</title>
-    <meta name="description" content="Shanjai R on why accuracy isn't the same as usefulness, and why a technically correct dashboard can still fail to help anyone make a decision." />
+    <title>Why Business Intelligence Dashboards Fail: 7 Common Reasons | Shanjai R</title>
+    <meta name="description" content="Understand why business intelligence dashboards fail despite accurate data. Explore dashboard adoption, KPI design, metric overload and the gap between reporting and decision-making.">
     <link rel="icon" href="assets/me/n.png">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
@@ -31,19 +31,17 @@
 
     <meta property="og:type"        content="article">
     <meta property="og:url"         content="https://shanjai.in/why-dashboards-fail.html">
-    <meta property="og:title"       content="Why Dashboards Fail Even When the Data Is Correct">
-    <meta property="og:description" content="Accuracy and usefulness are not the same property. A dashboard can have both, or accuracy alone, and only one of those is actually useful.">
+    <meta property="og:title"       content="Why Business Intelligence Dashboards Fail Even When the Data Is Correct">
+    <meta property="og:description" content="Understand why business intelligence dashboards fail despite accurate data. Explore dashboard adoption, KPI design, metric overload and the gap between reporting and decision-making.">
     <meta property="og:image"       content="https://shanjai.in/assets/og-preview.png">
 
     <meta name="twitter:card"        content="summary_large_image">
-    <meta name="twitter:title"       content="Why Dashboards Fail Even When the Data Is Correct">
-    <meta name="twitter:description" content="A dashboard can be completely accurate and still fail to change a single decision.">
+    <meta name="twitter:title"       content="Why Business Intelligence Dashboards Fail Even When the Data Is Correct">
+    <meta name="twitter:description" content="Understand why business intelligence dashboards fail despite accurate data. Explore dashboard adoption, KPI design, metric overload and the gap between reporting and decision-making.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles/fonts.css">
     <link rel="stylesheet" href="styles/styles.css">
     <link rel="stylesheet" href="styles/cookie-consent.css">
     <link rel="stylesheet" href="styles/sticky-cta.css">
@@ -52,11 +50,17 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Why Dashboards Fail Even When the Data Is Correct",
-      "author": { "@type": "Person", "name": "Shanjai R", "url": "https://shanjai.in/" },
+      "headline": "Why Business Intelligence Dashboards Fail Even When the Data Is Correct",
+      "description": "Understand why business intelligence dashboards fail despite accurate data. Explore dashboard adoption, KPI design, metric overload and the gap between reporting and decision-making.",
+      "image": "https://shanjai.in/assets/og-preview.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://shanjai.in/#person",
+        "name": "Shanjai R",
+        "url": "https://shanjai.in/"
+      },
       "datePublished": "2026-08-16",
-      "dateModified": "2026-08-16",
-      "description": "Accuracy and usefulness are not the same property. A dashboard can have both, or accuracy alone, and only one of those is actually useful.",
+      "dateModified": "2026-12-25",
       "mainEntityOfPage": "https://shanjai.in/why-dashboards-fail.html"
     }
     </script>
@@ -65,9 +69,24 @@
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://shanjai.in/" },
-        { "@type": "ListItem", "position": 2, "name": "Writing", "item": "https://shanjai.in/#posts" },
-        { "@type": "ListItem", "position": 3, "name": "Why Dashboards Fail Even When the Data Is Correct", "item": "https://shanjai.in/why-dashboards-fail.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanjai.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Thinking",
+          "item": "https://shanjai.in/thinking/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Why Dashboards Fail",
+          "item": "https://shanjai.in/why-dashboards-fail.html"
+        }
       ]
     }
     </script>
@@ -173,7 +192,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="sara.html"                 class="mobile-link mobile-link--sub">Hire a Data Scientist</a></li>
@@ -210,26 +229,108 @@
 
         <section class="cs-hero fade-in-up">
             <span class="proj-status">Writing</span>
-            <h1>Why Dashboards Fail Even When the Data Is Correct</h1>
+            <h1>Why Business Intelligence Dashboards Fail Even When the Data Is Correct</h1>
             <div class="cs-hero-meta">
                 <div class="cs-meta-item"><span class="cs-meta-k">Author</span><span class="cs-meta-v">Shanjai R</span></div>
                 <div class="cs-meta-item"><span class="cs-meta-k">Published</span><span class="cs-meta-v">Aug 2026</span></div>
-                <div class="cs-meta-item"><span class="cs-meta-k">Read</span><span class="cs-meta-v">3 min</span></div>
-                
+                <div class="cs-meta-item"><span class="cs-meta-k">Updated</span><span class="cs-meta-v">Dec 2026</span></div>
+                <div class="cs-meta-item"><span class="cs-meta-k">Read</span><span class="cs-meta-v">7 min</span></div>
             </div>
         </section>
 
-        <section class="cs-narrative fade-in-up">
+        <section class="cs-narrative longform">
             <p>Most dashboard failures I've seen have nothing to do with bad data. The numbers are right, the pipeline is healthy, the charts render exactly as designed, and the dashboard still doesn't get used, because it was never built to answer the question anyone actually had.</p>
+            <p>That kind of failure is hard to spot because no test catches it. Below are seven common reasons it happens, followed by how to design around them and how to tell whether a dashboard is earning its place. The examples come from e-commerce, but the pattern isn't specific to it.</p>
+            <nav class="lf-toc" aria-label="On this page">
+                <a href="#accurate">1. Accurate isn't useful</a>
+                <a href="#tracking">2. Tracking isn't deciding</a>
+                <a href="#too-many">3. Too many KPIs</a>
+                <a href="#context">4. Too little context</a>
+                <a href="#available">5. Built around available data</a>
+                <a href="#ownership">6. Nobody owns the response</a>
+                <a href="#adoption">7. It never enters the routine</a>
+                <a href="#design">Designing for decisions</a>
+                <a href="#evaluate">Evaluating a dashboard</a>
+            </nav>
 
-            <h2>Tracking is not deciding</h2>
+            <h2 id="accurate">1. Accurate data doesn't guarantee a useful decision</h2>
+            <p>Accuracy is a property of the data. Usefulness is a property of the relationship between the data and someone's choice. A dashboard can have the first without the second, and most quality processes only test the first.</p>
+            <p>Take a brand that sees its average selling price on a marketplace fell 4% last week. The figure may be exactly right. But the average could have moved because a reseller undercut the listed price, because a planned promotion started, or because cheaper products sold more. Those call for three different responses, one of which is to do nothing. The number is correct and still doesn't tell anyone which situation they're in.</p>
+
+            <h2 id="tracking">2. Tracking is not deciding</h2>
             <p>A dashboard can successfully track rankings, competitor movement, visibility and historical trends, and still leave the reader exactly where they started: informed, but not sure what to do next. That gap between tracking and deciding is the real failure mode, and it's invisible in a QA checklist because nothing about the data is wrong.</p>
-
-            <h2>The question that exposes it</h2>
             <p>The test I use now: if a product drops beyond a certain ranking, what should the client actually do? If there's no clear answer, the metric is decorative, no matter how accurate it is. This is the same idea behind <a href="knowledge-that-moves-decisions.html">knowledge that moves decisions being worth more than knowledge alone</a>, and it's the specific problem I ran into on the <a href="search-intelligence.html">Search Intelligence &amp; Brand Visibility</a> work, documented as the <a href="impact.html">Dashboard &rarr; Decision System</a> case.</p>
 
-            <h2>What changes when you design for it</h2>
+            <h2 id="too-many">3. Too many KPIs</h2>
+            <p>Metrics get added one reasonable request at a time and almost never get removed. Each addition looks free. The cost falls on the reader, who has to work out which of thirty numbers matters today.</p>
+            <p>Research on information overload describes this well. A widely cited <a href="https://doi.org/10.1080/01972240490507974" target="_blank" rel="noopener">review by Eppler and Mengis</a> covers studies across several management disciplines in which decision quality improves with more information up to a point and then declines. A page that shows everything has handed the job of prioritising to the person with the least time to do it.</p>
+            <p>There's a second problem. When a single KPI becomes a target, people optimise the number. Marilyn Strathern's phrasing is the one usually quoted: <a href="https://doi.org/10.1002/(SICI)1234-981X(199707)5:3%3C305::AID-EURO184%3E3.0.CO;2-4" target="_blank" rel="noopener">"When a measure becomes a target, it ceases to be a good measure."</a> A team judged on share of first-page results can improve it by chasing easy keywords nobody buys from. Pairing a target with a metric that would expose that behaviour, such as sales from those keywords, is a better defence than adding ten more charts.</p>
+
+            <h2 id="context">4. Too little context</h2>
+            <p>"Rank: 14" isn't information yet. It becomes information next to last week's rank, the normal weekly range, the competitor who moved above, and the stock status on that day.</p>
+            <p>Every number a reader is expected to act on needs at least one of these comparisons:</p>
+            <ul>
+                <li><strong>Time:</strong> is this different from its own recent history?</li>
+                <li><strong>Expectation:</strong> is it off target, or outside its normal range?</li>
+                <li><strong>Peers:</strong> did everyone move, or only us?</li>
+                <li><strong>Known events:</strong> was there a sale, a stockout or a gap in collection?</li>
+            </ul>
+            <p>The last one deserves attention in e-commerce. If yesterday's crawl covered only 60% of the usual listings, a drop in price violations may be a drop in observation. A dashboard that doesn't show its own coverage invites readers to celebrate a data gap.</p>
+
+            <h2 id="available">5. Designed around the data that was available</h2>
+            <p>Many dashboards start from a table. Someone lists the columns, builds a chart for each and arranges them on a page. The result describes the database faithfully and has no particular connection to anyone's job.</p>
+            <p>You can usually recognise these by their layout. The sections match source systems instead of questions: one tab for pricing, one for rankings, one for reviews. The person deciding whether to raise an advertising budget needs one fact from each, and has to assemble them by hand. Starting from the data also hides what's missing. If margin isn't in the warehouse, it never comes up, even when it's the figure that would settle the decision. The opposite approach, collecting everything in case it's needed, <a href="when-more-data-makes-a-product-worse.html">has problems of its own</a>.</p>
+
+            <h2 id="ownership">6. Nobody owns the response</h2>
+            <p>A chart turns red. Whose problem is it? If the answer is "the team's", it's often no one's. Many dashboards have an owner for the pipeline and an owner for the report, but nobody responsible for acting on what it says.</p>
+            <p>Ownership needs to be specific to the signal. For a price violation, that might mean the marketplace manager confirms it within a day and the account lead contacts the seller. Without that, the same violation can appear in every weekly review for a month, seen by everyone and handled by no one. It's an organisational gap that looks like a reporting one, and it's closely related to <a href="hidden-cost-of-losing-organizational-knowledge.html">how teams lose the context behind their own systems</a>.</p>
+
+            <h2 id="adoption">7. It never becomes part of anyone's routine</h2>
+            <p>Adoption is often treated as a training problem. More often, the dashboard asks for a habit nobody had a reason to form. It sits behind a separate login, loads slowly, or answers a monthly question on a page that expects a daily visit.</p>
+            <p>Trust matters just as much, and it's lost quickly. One badly wrong figure in front of a client can send people back to their own spreadsheets for a long time. That's why the monitoring systems I've written about put so much effort into <a href="competitor-intelligence.html">deciding when not to trust a price</a>. A visible "data incomplete" label costs far less credibility than a confident wrong number.</p>
+
+            <h2 id="design">Designing a decision-oriented dashboard</h2>
             <p>Once a metric is tied to a specific action, the whole dashboard reorganizes around it: fewer numbers, but each one answerable with "so what do I do." That's a smaller, quieter change than it sounds like, but it's the difference between a dashboard people check out of habit and one they actually act on.</p>
+            <p>In practice, that means filling in a table like this before drawing any charts:</p>
+            <div class="lf-table"><table>
+                <caption>Illustrative decision map for an e-commerce brand team</caption>
+                <thead><tr><th scope="col">Decision</th><th scope="col">Signal</th><th scope="col">Trigger</th><th scope="col">Action</th><th scope="col">Owner</th></tr></thead>
+                <tbody>
+                    <tr><td>Do we need to defend this keyword?</td><td>Rank for priority keywords, with stock status</td><td>Off page one for three days while in stock</td><td>Review listing and ad bid</td><td>Marketplace manager</td></tr>
+                    <tr><td>Is a seller breaking price policy?</td><td>Selling price against policy price</td><td>Below policy with no approved promotion</td><td>Verify, then contact the seller</td><td>Account lead</td></tr>
+                    <tr><td>Can we trust today's data?</td><td>Listings collected against expected</td><td>Coverage below its normal range</td><td>Hold the report and investigate</td><td>Data team</td></tr>
+                </tbody>
+            </table></div>
+            <p>The thresholds here are placeholders. The structure is the point. Rows that can't be completed are the useful ones, because they show where a metric has no decision behind it or a decision has no owner.</p>
+            <p>Three layout rules follow from it:</p>
+            <ol>
+                <li>Put exceptions first and full detail behind them. Readers should see what changed before they see everything.</li>
+                <li>Group by question, not by data source.</li>
+                <li>Show freshness and coverage on the page itself, not in a separate monitoring tool.</li>
+            </ol>
+            <p>Not every dashboard needs triggers. Exploratory tools exist to help analysts form questions, and forcing actions onto them would make them worse. The mistake is giving an exploratory tool to someone who needed an answer.</p>
+
+            <h2 id="evaluate">How to evaluate whether a dashboard works</h2>
+            <p>Page views tell you a dashboard is opened, not that it helps. Better questions are harder to automate and more revealing:</p>
+            <ul>
+                <li><strong>Which decision did it change last month?</strong> Ask users for a specific example. Vague praise usually means there isn't one.</li>
+                <li><strong>How long does it take to go from signal to action?</strong> If it hasn't shortened, the dashboard is adding visibility without speed.</li>
+                <li><strong>What share of alerts led to something?</strong> A low share means the thresholds are too loose, or the alerts are going to the wrong person.</li>
+                <li><strong>Do people export the data to answer their real question?</strong> Regular exports describe the dashboard you should have built.</li>
+                <li><strong>What happens if you remove a chart?</strong> If nobody asks for it within a reporting cycle, leave it out.</li>
+            </ul>
+            <p>Academic work supports looking at fit instead of features. A <a href="https://doi.org/10.1016/j.accinf.2011.08.002" target="_blank" rel="noopener">review of dashboards in performance management</a> by Yigitbasioglu and Velcu considers design in relation to purpose and user, not as a universal checklist.</p>
+            <p>If you only do one thing, take an existing dashboard and write the decision next to each chart. The blanks are your backlog.</p>
+        </section>
+
+        <section class="more-writing" aria-labelledby="related-reading">
+            <h2 class="cs-section-title" id="related-reading">Related Reading</h2>
+            <div class="more-writing-list">
+                <a href="search-intelligence.html">Search Intelligence &amp; Brand Visibility Analytics</a>
+                <a href="knowledge-that-moves-decisions.html">Knowledge That Moves Decisions Is More Valuable Than Knowledge Alone</a>
+                <a href="the-most-expensive-data.html">The Most Expensive Data Is the Data That Changes Nothing</a>
+                <a href="hidden-cost-of-losing-organizational-knowledge.html">The Hidden Cost of Losing Organizational Knowledge</a>
+            </div>
         </section>
 
         <section class="cs-cta fade-in-up">

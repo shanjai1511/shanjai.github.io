@@ -40,10 +40,8 @@
     <meta name="twitter:description" content="Why the history behind a system is worth as much as the code itself.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles/fonts.css">
     <link rel="stylesheet" href="styles/styles.css">
     <link rel="stylesheet" href="styles/cookie-consent.css">
     <link rel="stylesheet" href="styles/sticky-cta.css">
@@ -53,7 +51,8 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "The Hidden Cost of Losing Organizational Knowledge",
-      "author": { "@type": "Person", "name": "Shanjai R", "url": "https://shanjai.in/" },
+      "image": "https://shanjai.in/assets/og-preview.png",
+      "author": { "@type": "Person", "@id": "https://shanjai.in/#person", "name": "Shanjai R", "url": "https://shanjai.in/" },
       "datePublished": "2026-08-16",
       "dateModified": "2026-08-16",
       "description": "Systems outlast the people who build them. The cost of forgetting why they were built that way shows up later, and quietly.",
@@ -66,7 +65,7 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://shanjai.in/" },
-        { "@type": "ListItem", "position": 2, "name": "Writing", "item": "https://shanjai.in/#posts" },
+        { "@type": "ListItem", "position": 2, "name": "Thinking", "item": "https://shanjai.in/thinking/" },
         { "@type": "ListItem", "position": 3, "name": "The Hidden Cost of Losing Organizational Knowledge", "item": "https://shanjai.in/hidden-cost-of-losing-organizational-knowledge.html" }
       ]
     }
@@ -173,7 +172,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="sara.html"                 class="mobile-link mobile-link--sub">Hire a Data Scientist</a></li>
@@ -231,6 +230,16 @@
 
             <h2>What I try to do about it</h2>
             <p>Practically, this means treating the history behind a system as part of the system: worth asking about, worth retaining, worth passing on deliberately rather than assuming it'll survive on its own. It's a small habit, but over enough time it's the difference between a team that re-investigates the same problem and one that recognizes it on sight.</p>
+        </section>
+
+        <section class="more-writing" aria-labelledby="related-reading">
+            <h2 class="cs-section-title" id="related-reading">Related Reading</h2>
+            <div class="more-writing-list">
+                <a href="philosophy.html">How I Think About Systems</a>
+                <a href="failure-to-learning.html">Failure → Learning</a>
+                <a href="why-dashboards-fail.html">Why Business Intelligence Dashboards Fail</a>
+                <a href="impact.html">What Changed Because I Worked On It</a>
+            </div>
         </section>
 
         <section class="cs-cta fade-in-up">

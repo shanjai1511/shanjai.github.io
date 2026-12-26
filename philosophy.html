@@ -40,10 +40,8 @@
     <meta name="twitter:description" content="Six principles behind how I approach data systems and engineering decisions.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles/fonts.css">
     <link rel="stylesheet" href="styles/styles.css">
     <link rel="stylesheet" href="styles/cookie-consent.css">
     <link rel="stylesheet" href="styles/sticky-cta.css">
@@ -53,8 +51,35 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "How I Think About Systems",
-      "author": { "@type": "Person", "name": "Shanjai R", "url": "https://shanjai.in/" },
+      "image": "https://shanjai.in/assets/og-preview.png",
+      "author": { "@type": "Person", "@id": "https://shanjai.in/#person", "name": "Shanjai R", "url": "https://shanjai.in/" },
       "description": "My approach has changed from building what was requested to understanding what is actually worth building."
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanjai.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Thinking",
+          "item": "https://shanjai.in/thinking/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How I Think About Systems",
+          "item": "https://shanjai.in/philosophy.html"
+        }
+      ]
     }
     </script>
 </head>
@@ -160,7 +185,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="sara.html"                 class="mobile-link mobile-link--sub">Hire a Data Scientist</a></li>
@@ -205,7 +230,7 @@
             <div class="glass-card process-strip">
                 <span class="ps-label">The Framework</span>
                 <div class="ps-steps">
-                    <div class="ps-step"><i class="lni lni-target-custom ps-icon"></i><span class="ps-name">Understand</span><span class="ps-detail">What decision is this meant to improve?</span></div>
+                    <div class="ps-step"><i class="lni lni-target ps-icon"></i><span class="ps-name">Understand</span><span class="ps-detail">What decision is this meant to improve?</span></div>
                     <span class="ps-arrow"><i class="lni lni-arrow-right"></i></span>
                     <div class="ps-step"><i class="lni lni-search-alt ps-icon"></i><span class="ps-name">Investigate</span><span class="ps-detail">Find the bottleneck behind the symptom.</span></div>
                     <span class="ps-arrow"><i class="lni lni-arrow-right"></i></span>
@@ -306,6 +331,16 @@
                         <p class="ph-text">Sometimes the highest-leverage improvement isn't faster code or more infrastructure. It is removing something that never needed to exist.</p>
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <section class="more-writing" aria-labelledby="related-reading">
+            <h2 class="cs-section-title" id="related-reading">Related Reading</h2>
+            <div class="more-writing-list">
+                <a href="impact.html">What Changed Because I Worked On It</a>
+                <a href="knowledge-that-moves-decisions.html">Knowledge That Moves Decisions Is More Valuable Than Knowledge Alone</a>
+                <a href="when-more-data-makes-a-product-worse.html">When More Data Makes a Product Worse</a>
+                <a href="hidden-cost-of-losing-organizational-knowledge.html">The Hidden Cost of Losing Organizational Knowledge</a>
             </div>
         </section>
 

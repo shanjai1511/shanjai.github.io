@@ -19,7 +19,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Data Science &amp; Intelligence Projects | Shanjai R</title>
-    <meta name="description" content="Systems that turn large, messy marketplace and web datasets into competitor, price and search intelligence. Software engineering, data engineering, analytics and data science, by Shanjai R." />
+    <meta name="description" content="Case studies in data engineering and e-commerce intelligence by Shanjai R: web data extraction, product matching, price monitoring, search visibility and competitor analysis.">
     <link rel="icon" href="../assets/me/n.png">
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
@@ -40,13 +40,31 @@
     <meta name="twitter:description" content="Systems that turn large, messy marketplace and web datasets into intelligence.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../styles/fonts.css">
     <link rel="stylesheet" href="../styles/styles.css">
     <link rel="stylesheet" href="../styles/cookie-consent.css">
     <link rel="stylesheet" href="../styles/sticky-cta.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanjai.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Projects",
+          "item": "https://shanjai.in/projects/"
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -150,7 +168,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="../projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="../about/index.html"      class="mobile-link">About</a></li>
@@ -183,6 +201,7 @@
         </section>
 
         <section class="fade-in-up">
+            <h2 class="sr-only">Projects</h2>
             <div class="projects-stack">
                 <div class="projects-compact-grid">
 
@@ -348,7 +367,7 @@
             <div class="cs-narrative" style="border-top:none; padding-top:0;">
                 <h2 class="cs-section-title">On Data Pipeline Architecture</h2>
                 <p>A significant part of my engineering work has involved building the layers between raw external data and the information consumed by downstream systems: collection, fetching, extraction, validation, transformation, storage, analytics, business intelligence.</p>
-                <p>That work taught me that data engineering isn't only about moving data from one place to another. The difficult part is deciding what should be collected, what should be ignored, how data should be structured, how quality should be validated, and how downstream consumers will actually use it. Every project above is a different answer to some part of that question.</p>
+                <p>That work taught me that data engineering isn't only about moving data from one place to another. The difficult part is deciding what should be collected, what should be ignored, how data should be structured, <a href="../when-more-data-makes-a-product-worse.html">how quality should be validated</a>, and <a href="../why-dashboards-fail.html">how downstream consumers will actually use it</a>. Every project above is a different answer to some part of that question.</p>
             </div>
         </section>
 
