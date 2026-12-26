@@ -1,3 +1,8 @@
 .claude/
 Gallary Photos/
 *.bak-*
+
+# Unpublished articles and private SEO notes (see tools/site.py)
+drafts/
+seo/
+__pycache__/

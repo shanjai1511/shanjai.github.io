@@ -40,10 +40,8 @@
     <meta name="twitter:description" content="Three honest case notes on things that technically worked but weren't right, and what they taught me.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles/fonts.css">
     <link rel="stylesheet" href="styles/styles.css">
     <link rel="stylesheet" href="styles/cookie-consent.css">
     <link rel="stylesheet" href="styles/sticky-cta.css">
@@ -55,7 +53,7 @@
       "name": "Failure → Learning",
       "url": "https://shanjai.in/failure-to-learning.html",
       "description": "Three honest case notes on things that technically worked but weren't right, and what they taught me.",
-      "author": { "@type": "Person", "name": "Shanjai R", "url": "https://shanjai.in/" }
+      "author": { "@type": "Person", "@id": "https://shanjai.in/#person", "name": "Shanjai R", "url": "https://shanjai.in/" }
     }
     </script>
     <script type="application/ld+json">
@@ -172,7 +170,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="sara.html"                 class="mobile-link mobile-link--sub">Hire a Data Scientist</a></li>
@@ -214,6 +212,7 @@
         </section>
 
         <section class="fade-in-up">
+            <h2 class="sr-only">Lessons</h2>
             <div class="wc-list">
                 <div class="wc-item">
                     <span class="wc-num">01</span>

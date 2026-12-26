@@ -115,7 +115,7 @@
         {
             id: "writing",
             keywords: ["writing", "blog", "article", "articles", "essay", "essays", "journal", "posts", "read", "beyond the obvious"],
-            answer: "I write essays on data, systems and decisions - some published as a Journal on this site (\"Beyond the Obvious\"), others on LinkedIn and Medium. Topics include why dashboards fail even when the data is correct, why the costliest data is the data nobody acts on, and why second-order effects are easy to miss.",
+            answer: "I write essays on data, systems and decisions - some published on this site, others on LinkedIn and Medium. Topics include why dashboards fail even when the data is correct, why the costliest data is the data nobody acts on, and why second-order effects are easy to miss.",
             links: [{ label: "Read the Writing", href: "index.html#posts" }],
         },
         {

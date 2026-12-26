@@ -40,10 +40,8 @@
     <meta name="twitter:description" content="See where a brand sits relative to competitors on price, breadth and visibility: an interactive demo.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="../../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../../styles/fonts.css">
     <link rel="stylesheet" href="../../../styles/styles.css">
     <link rel="stylesheet" href="../../../styles/cookie-consent.css">
     <link rel="stylesheet" href="../../../styles/sticky-cta.css">
@@ -68,6 +66,38 @@
         "name": "Shanjai R",
         "url": "https://shanjai.in/"
       }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanjai.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Playground",
+          "item": "https://shanjai.in/playground/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "E-commerce Intelligence",
+          "item": "https://shanjai.in/playground/ecommerce/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Market Position Analyzer",
+          "item": "https://shanjai.in/playground/ecommerce/market-position-analyzer/"
+        }
+      ]
     }
     </script>
 </head>
@@ -173,7 +203,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="../../../projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="../../../about/index.html"      class="mobile-link">About</a></li>

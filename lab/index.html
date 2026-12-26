@@ -40,10 +40,8 @@
     <meta name="twitter:description" content="Experiments and open questions in data, machine learning and AI.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../styles/fonts.css">
     <link rel="stylesheet" href="../styles/styles.css">
     <link rel="stylesheet" href="../styles/cookie-consent.css">
     <link rel="stylesheet" href="../styles/sticky-cta.css">
@@ -51,7 +49,7 @@
         .lab-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
         .lab-card { padding: 2rem; display: flex; flex-direction: column; gap: 0.9rem; }
         .lab-q { font-family: 'Inter', sans-serif; font-size: 1.35rem; font-weight: 600; line-height: 1.35; }
-        .lab-label { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.4px; color: var(--text-secondary); opacity: 0.85; }
+        .lab-label { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.4px; color: var(--text-secondary); }
         .lab-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
         .lab-tags span { font-size: 0.72rem; font-weight: 600; color: var(--text-secondary); border: 1px solid var(--glass-border); padding: 0.2rem 0.6rem; border-radius: 3px; }
         .lab-goal { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.65; }
@@ -61,6 +59,26 @@
         .lab-status--planned { color: var(--text-secondary); background: rgba(28,27,23,0.05); border: 1px solid var(--glass-border); }
         @media (max-width: 780px) { .lab-grid { grid-template-columns: 1fr; } }
     </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanjai.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "The Lab",
+          "item": "https://shanjai.in/lab/"
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -164,7 +182,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="../projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="../about/index.html"      class="mobile-link">About</a></li>
@@ -187,6 +205,7 @@
         </section>
 
         <section class="fade-in-up">
+            <h2 class="sr-only">Experiments</h2>
             <div class="lab-grid">
 
                 <div class="glass-card lab-card">
@@ -194,7 +213,7 @@
                     <h3 class="lab-q">Can we determine whether two marketplace listings represent the same underlying product?</h3>
                     <span class="lab-label">Exploring</span>
                     <div class="lab-tags"><span>Text similarity</span><span>Product attributes</span><span>Brand info</span><span>Category context</span><span>Embeddings</span><span>Similarity scoring</span></div>
-                    <p class="lab-goal"><strong>Goal:</strong> build a system that can identify potentially identical or closely related products across different sources.</p>
+                    <p class="lab-goal"><strong>Goal:</strong> build a system that can <a href="../product-matching.html">identify potentially identical or closely related products</a> across different sources.</p>
                     <div class="lab-status-row"><span>Product Similarity</span><span class="lab-status lab-status--exploring">Exploring</span></div>
                 </div>
 
@@ -212,7 +231,7 @@
                     <h3 class="lab-q">What factors are associated with better marketplace search visibility?</h3>
                     <span class="lab-label">Exploring</span>
                     <div class="lab-tags"><span>Search rank</span><span>Keyword</span><span>Brand</span><span>Category</span><span>Price</span><span>Ranking changes over time</span></div>
-                    <p class="lab-goal"><strong>Goal:</strong> move from simply tracking ranking to understanding the factors associated with ranking performance.</p>
+                    <p class="lab-goal"><strong>Goal:</strong> move from simply <a href="../search-intelligence.html">tracking ranking</a> to understanding the factors associated with ranking performance.</p>
                     <div class="lab-status-row"><span>Search Ranking Analysis</span><span class="lab-status lab-status--exploring">Exploring</span></div>
                 </div>
 
@@ -230,7 +249,7 @@
                     <h3 class="lab-q">Can unusual marketplace behavior be detected automatically?</h3>
                     <span class="lab-label">Planned</span>
                     <div class="lab-tags"><span>Price anomalies</span><span>Ranking anomalies</span><span>Availability changes</span><span>Unexpected data changes</span><span>Time-series behavior</span></div>
-                    <p class="lab-goal"><strong>Goal:</strong> identify meaningful anomalies without overwhelming the user with false positives.</p>
+                    <p class="lab-goal"><strong>Goal:</strong> identify <a href="../playground/data-quality/outlier-detective/index.html">meaningful anomalies</a> without overwhelming the user with false positives.</p>
                     <div class="lab-status-row"><span>Anomaly Detection</span><span class="lab-status lab-status--planned">Planned</span></div>
                 </div>
 

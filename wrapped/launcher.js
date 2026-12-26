@@ -85,5 +85,9 @@
     if (location.hash === "#wrapped") open();
     // Auto-open once for first-time visitors. Skipped when the visitor
     // arrived on a deep link (#contact, #projects…) or data-autoplay="off".
-    else if (!seen && !location.hash && !(me && me.dataset.autoplay === "off")) setTimeout(open, 1200);
+    else if (!seen && !location.hash && !(me && me.dataset.autoplay === "off")) {
+        // counted from page load, so the deck never competes with the page itself
+        const start = () => setTimeout(open, 1200);
+        if (document.readyState === "complete") start(); else window.addEventListener("load", start);
+    }
 })();

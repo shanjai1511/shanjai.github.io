@@ -13,14 +13,13 @@
             'ad_user_data': 'denied',
             'ad_personalization': 'denied'
         });
-        gtag('config', 'UA-177242401-1');
         gtag('config', 'G-QSSV85L7QK');
     </script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SARA: Scalable Automated Retrieval Architecture | Shanjai R</title>
-    <meta name="description" content="A production-grade web data pipeline discovering, retrieving, and parsing structured records from 22 fashion e-commerce and media sites into Elasticsearch. Built by Shanjai R." />
+    <title>SARA: Scalable Web Data Extraction &amp; Processing Architecture | Shanjai R</title>
+    <meta name="description" content="Explore SARA, a Python-based distributed web data extraction architecture using RabbitMQ, independent workers and Elasticsearch to collect, process and index data.">
     <link rel="icon" href="assets/me/n.png">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
@@ -32,19 +31,17 @@
 
     <meta property="og:type"        content="website">
     <meta property="og:url"         content="https://shanjai.in/sara.html">
-    <meta property="og:title"       content="SARA: Scalable Automated Retrieval Architecture">
-    <meta property="og:description" content="A production-grade web data pipeline discovering, retrieving, and parsing structured records from 22 fashion e-commerce and media sites into Elasticsearch.">
+    <meta property="og:title"       content="SARA: Scalable Web Data Extraction &amp; Processing Architecture">
+    <meta property="og:description" content="Explore SARA, a Python-based distributed web data extraction architecture using RabbitMQ, independent workers and Elasticsearch to collect, process and index data.">
     <meta property="og:image"       content="https://shanjai.in/assets/og-preview.png">
 
     <meta name="twitter:card"        content="summary_large_image">
-    <meta name="twitter:title"       content="SARA: Scalable Automated Retrieval Architecture">
-    <meta name="twitter:description" content="A production-grade web data pipeline for fashion e-commerce and media intelligence.">
+    <meta name="twitter:title"       content="SARA: Scalable Web Data Extraction &amp; Processing Architecture">
+    <meta name="twitter:description" content="Explore SARA, a Python-based distributed web data extraction architecture using RabbitMQ, independent workers and Elasticsearch to collect, process and index data.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles/fonts.css">
     <link rel="stylesheet" href="styles/styles.css">
     <link rel="stylesheet" href="styles/cookie-consent.css">
     <link rel="stylesheet" href="styles/sticky-cta.css">
@@ -53,11 +50,54 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "CreativeWork",
-      "name": "SARA: Scalable Automated Retrieval Architecture",
-      "author": { "@type": "Person", "name": "Shanjai R", "url": "https://shanjai.in/" },
-      "codeRepository": "https://github.com/shanjai1511/SARA",
-      "description": "A production-grade web data pipeline for fashion e-commerce and media intelligence."
+      "@type": "TechArticle",
+      "headline": "SARA: Scalable Web Data Extraction & Processing Architecture",
+      "description": "Explore SARA, a Python-based distributed web data extraction architecture using RabbitMQ, independent workers and Elasticsearch to collect, process and index data.",
+      "image": "https://shanjai.in/assets/og-preview.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://shanjai.in/#person",
+        "name": "Shanjai R",
+        "url": "https://shanjai.in/"
+      },
+      "datePublished": "2026-08-15",
+      "dateModified": "2026-12-25",
+      "mainEntityOfPage": "https://shanjai.in/sara.html",
+      "about": {
+        "@type": "SoftwareSourceCode",
+        "name": "SARA: Scalable Automated Retrieval Architecture",
+        "codeRepository": "https://github.com/shanjai1511/SARA",
+        "programmingLanguage": "Python",
+        "author": {
+          "@id": "https://shanjai.in/#person"
+        }
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanjai.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Projects",
+          "item": "https://shanjai.in/projects/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SARA",
+          "item": "https://shanjai.in/sara.html"
+        }
+      ]
     }
     </script>
 </head>
@@ -163,7 +203,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="sara.html"                 class="mobile-link mobile-link--sub">Hire a Data Scientist</a></li>
@@ -199,8 +239,7 @@
 
         <section class="cs-hero fade-in-up">
             <span class="proj-status">Currently Building</span>
-            <h1>SARA</h1>
-            <p class="cs-hero-sub">Scalable Automated Retrieval Architecture</p>
+            <h1>SARA <span class="cs-h1-sub">Scalable Automated Retrieval Architecture</span></h1>
             <p class="cs-hero-lede">Fashion and retail intelligence lives across dozens of websites with no shared structure. SARA is my exploration into what it takes to turn that fragmentation into a searchable, production-grade intelligence layer.</p>
             <div class="cs-hero-meta">
                 <div class="cs-meta-item"><span class="cs-meta-k">Type</span><span class="cs-meta-v">Independent Project</span></div>
@@ -285,6 +324,138 @@
             <div class="proj-tags"><span>Python</span><span>RabbitMQ</span><span>Elasticsearch</span><span>Kibana</span><span>FastAPI</span><span>Streamlit</span><span>APScheduler</span></div>
         </section>
 
+        <section class="cs-narrative longform" id="deep-dive">
+            <h2 class="cs-section-title">Architecture in Detail</h2>
+            <p>The sections below follow the code in the <a href="https://github.com/shanjai1511/SARA" target="_blank" rel="noopener">public SARA repository</a>, including the parts I'd change.</p>
+            <nav class="lf-toc" aria-label="On this page">
+                <a href="#objectives">Objectives</a>
+                <a href="#conventional">Where conventional scrapers break</a>
+                <a href="#architecture">Distributed architecture</a>
+                <a href="#queues">RabbitMQ and queues</a>
+                <a href="#workers">Independent workers</a>
+                <a href="#indexing">Processing and indexing</a>
+                <a href="#failures">Failures and retries</a>
+                <a href="#scaling">Scalability</a>
+                <a href="#limitations">Limitations</a>
+                <a href="#future">Future improvements</a>
+            </nav>
+
+            <h2 id="objectives">What SARA is meant to do</h2>
+            <p>SARA has one job: collect structured records from fashion retailers and fashion trade media on a schedule, and make them searchable. Three objectives shape the design:</p>
+            <ul>
+                <li><strong>Isolate site-specific code.</strong> Each site gets a small discovery class, a small parser class and a YAML file for each. Everything else is shared.</li>
+                <li><strong>Contain failure.</strong> One site going down, changing its layout or blocking requests should cost that site's run and nothing more.</li>
+                <li><strong>Make failure visible.</strong> A crawl that didn't work should say so, with enough context to diagnose it.</li>
+            </ul>
+
+            <h2 id="conventional">Where conventional scraping architectures break</h2>
+            <p>The usual scraper is a loop: request a page, parse it, write a row, move on. It works, and for a single site it's often the right choice. It degrades in predictable ways as sites are added.</p>
+            <ul>
+                <li><strong>Fetching and parsing share a fate.</strong> If a selector is wrong, the page has already been fetched and thrown away, so fixing the parser means crawling again.</li>
+                <li><strong>The slowest step sets the pace.</strong> Network waits, CPU-bound parsing and database writes all queue behind each other.</li>
+                <li><strong>Progress lives in memory.</strong> When the process dies at page 4,000, the list of remaining pages dies with it.</li>
+                <li><strong>Every script has its own retry policy.</strong> Improving one doesn't improve the rest. That was the lesson of the <a href="web-scraping-pipeline.html">YAML-driven scraping pipeline</a> that came before SARA.</li>
+            </ul>
+
+            <h2 id="architecture">Distributed crawling architecture</h2>
+            <p>SARA splits work at two levels. The outer level distributes whole crawls: one job means "crawl this site now", and any free worker can take it. The inner level splits a single crawl into discovery, retrieval and parsing.</p>
+            <figure class="lf-figure">
+                <div class="lf-scroll" tabindex="0" role="group" aria-label="SARA architecture diagram, scrollable">
+                <svg viewBox="0 0 860 430" role="img" aria-labelledby="saraDiagT saraDiagD">
+                    <title id="saraDiagT">SARA architecture</title>
+                    <desc id="saraDiagD">The scheduler publishes crawl jobs to a RabbitMQ priority queue. Five workers pull jobs. Inside a crawl, discovery publishes URLs to a per-crawl queue, the retriever fetches them and saves HTML files, and the parser writes a CSV that is bulk-indexed into Elasticsearch. Failed runs send an alert and go to a dead-letter queue, from which they can be replayed.</desc>
+                    <defs><marker id="sArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="d-head"/></marker></defs>
+                    <g class="d-line" marker-end="url(#sArr)">
+                        <path d="M170 50H238" marker-end="url(#sArr)"/><path d="M430 50H498" marker-end="url(#sArr)"/><path d="M595 80V142" marker-end="url(#sArr)"/>
+                        <path d="M190 235H228" marker-end="url(#sArr)"/><path d="M390 235H428" marker-end="url(#sArr)"/><path d="M590 235H628" marker-end="url(#sArr)"/>
+                        <path d="M715 300V348" marker-end="url(#sArr)"/><path d="M335 300V348" marker-end="url(#sArr)"/>
+                        <path class="d-dash" d="M230 378H12V110H335V82" marker-end="url(#sArr)"/>
+                    </g>
+                    <rect class="d-group" x="30" y="145" width="800" height="155" rx="14"/>
+                    <text class="d-tag" x="48" y="170">ONE CRAWL, RUN BY ONE WORKER</text>
+                    <g class="d-box"><rect x="30" y="20" width="140" height="60" rx="10"/><rect x="240" y="20" width="190" height="60" rx="10"/><rect x="500" y="20" width="190" height="60" rx="10"/>
+                        <rect x="50" y="200" width="140" height="70" rx="10"/><rect x="230" y="200" width="160" height="70" rx="10"/><rect x="430" y="200" width="160" height="70" rx="10"/><rect x="630" y="200" width="170" height="70" rx="10"/>
+                        <rect x="230" y="350" width="210" height="60" rx="10"/><rect x="610" y="350" width="210" height="60" rx="10"/></g>
+                    <g class="d-t"><text x="100" y="46">Scheduler</text><text x="335" y="46">Crawl job queue</text><text x="595" y="46">5 workers</text><text x="120" y="231">Discovery</text><text x="310" y="231">URL queue</text><text x="510" y="231">Retriever</text><text x="715" y="231">Parser</text><text x="335" y="376">Dead-letter queue</text><text x="715" y="376">Elasticsearch</text></g>
+                    <g class="d-s"><text x="100" y="65">APScheduler</text><text x="335" y="65">RabbitMQ, priority 0 to 10</text><text x="595" y="65">systemd services</text><text x="120" y="250">finds page URLs</text><text x="310" y="250">RabbitMQ, per crawl</text><text x="510" y="250">saves raw HTML</text><text x="715" y="250">fields to CSV</text><text x="335" y="395">failed runs, plus an alert</text><text x="715" y="395">commerce and media indices</text></g>
+                    <text class="d-s" x="70" y="104" style="text-anchor:start">replay</text>
+                </svg>
+                </div>
+                <figcaption>Jobs are distributed at the top; one crawl's stages run inside the box. The dashed line is a manual replay of failed runs.</figcaption>
+            </figure>
+            <p>Discovery and retrieval overlap. The retriever starts once URLs are waiting in the queue, so a site with thousands of product pages doesn't have to be fully enumerated before the first one is fetched. Parsing waits for both to finish. If discovery finds nothing, the later stages are skipped.</p>
+
+            <h2 id="queues">RabbitMQ and queue management</h2>
+            <p>There are two kinds of queue, and they behave differently because they protect different things.</p>
+            <div class="lf-table"><table>
+                <caption>The two kinds of queue in SARA</caption>
+                <thead><tr><th scope="col">Property</th><th scope="col">Crawl job queue</th><th scope="col">URL queue</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">One message is</th><td>A whole crawl: project, site, schedule ID, priority</td><td>One page URL</td></tr>
+                    <tr><th scope="row">Lifetime</th><td>Permanent and durable</td><td>Created for one crawl, deleted once drained</td></tr>
+                    <tr><th scope="row">Acknowledged</th><td>Automatically, on delivery</td><td>Manually, after the fetch succeeds or fails</td></tr>
+                    <tr><th scope="row">If a consumer dies</th><td>The job is lost until its next schedule</td><td>Unacknowledged URLs go back to the queue</td></tr>
+                </tbody>
+            </table></div>
+            <p>Automatic acknowledgement on the job queue is a deliberate compromise. RabbitMQ's own documentation describes it as <a href="https://www.rabbitmq.com/docs/confirms" target="_blank" rel="noopener">unsafe and not suitable for all workloads</a>, because a message counts as delivered the moment it's sent. But a crawl can run for up to eight hours, and holding a connection open that long to acknowledge at the end means fighting <a href="https://www.rabbitmq.com/docs/heartbeats" target="_blank" rel="noopener">heartbeat timeouts</a>. So each worker connects, takes one job, disconnects and starts work. If it crashes, the next scheduled run covers the gap. For recurring crawls that's an acceptable loss. For one-off jobs it wouldn't be.</p>
+            <p>URL messages are marked persistent, and a stale queue left by an earlier attempt at the same run is purged before the new one starts.</p>
+
+            <h2 id="workers">Independent worker execution</h2>
+            <p>Five workers run as separate systemd services. An idle worker polls the job queue every 15 seconds. A busy one runs a single crawl as a child process with an eight-hour limit, after which the crawl is killed and the worker moves on.</p>
+            <p>Running each crawl as a child process is what makes the isolation real. A memory leak or hard crash in one site's parser ends that process, not the worker. Stopping a worker also terminates its child cleanly, so restarting a service doesn't leave an orphaned crawl still sending requests.</p>
+            <p>Workers know nothing about each other. The scheduler doesn't know how many exist, and only the queue connects them.</p>
+
+            <h2 id="indexing">Data processing and indexing</h2>
+            <p>The retriever writes raw HTML to disk before anything is parsed. That costs storage and buys the most useful property in the pipeline: a parser bug can be fixed and rerun against saved pages without touching the site again.</p>
+            <p>The parser reads each site's field list from YAML and calls one method per field. When a field fails, that field becomes empty, the error is logged with its URL, and the rest of the record survives. Pages are parsed in a bounded thread pool, so memory depends on the number of threads and not on the number of pages.</p>
+            <p>Records go to a CSV first, then to Elasticsearch in batches of 500, up to three attempts per batch. There are two indices, one for commerce and one for media, with a site name and timestamp on every document so Kibana can filter by either.</p>
+
+            <h2 id="failures">Failure handling and retries</h2>
+            <p>Failures are handled at the level where something useful can be done about them.</p>
+            <div class="lf-table"><table>
+                <caption>What happens when something fails</caption>
+                <thead><tr><th scope="col">What fails</th><th scope="col">Response</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">A request</th><td>Retried with exponential backoff (1, 2, 4 seconds), three retries by default and configurable per site</td></tr>
+                    <tr><th scope="row">A page returns 200 but is a bot challenge</th><td>Recognised by its content and passed to a browser-based fallback; if that fails too, it's recorded as a failure instead of being saved as product data</td></tr>
+                    <tr><th scope="row">A URL, after all retries</th><td>Logged and counted as failed, then dropped from this run</td></tr>
+                    <tr><th scope="row">A field</th><td>Left empty and logged; the record is kept</td></tr>
+                    <tr><th scope="row">A stage or whole crawl</th><td>Marked failed, alert sent by email or Slack, record written to the dead-letter queue</td></tr>
+                    <tr><th scope="row">RabbitMQ is unreachable</th><td>Caught by a check before the crawl starts, so no work is half done</td></tr>
+                </tbody>
+            </table></div>
+            <p>The second row matters most. A blocked page with a success status is the most dangerous response a crawler gets, because every layer below it believes the request worked. Failed runs in the dead-letter queue can be inspected from the dashboard and replayed at a lower priority, so they don't push ahead of scheduled work.</p>
+
+            <h2 id="scaling">Scalability considerations</h2>
+            <p>SARA scales along three separate axes, and it helps to be clear about which one is the constraint.</p>
+            <ul>
+                <li><strong>More sites.</strong> Add a discovery class, a parser class and their YAML files. A scaffold script generates the starting point, and a validation tool checks that everything is wired up.</li>
+                <li><strong>More crawls at once.</strong> Start another worker. The scheduler and the pipeline code don't change.</li>
+                <li><strong>A faster single crawl.</strong> Raise the fetch or parse thread count. This is usually the wrong lever: the limit is how much traffic a site will reasonably accept, not how much a server can send.</li>
+            </ul>
+            <p>That last point is why SARA adds throughput by crawling more sites in parallel, not by crawling any one site harder.</p>
+
+            <h2 id="limitations">Architecture limitations</h2>
+            <p>These are real constraints in the current code:</p>
+            <ul>
+                <li><strong>A job can be lost.</strong> With automatic acknowledgement, a worker crash loses the crawl until its next scheduled run.</li>
+                <li><strong>Re-indexing creates duplicates.</strong> Documents are indexed without an explicit ID, so uploading the same file twice stores it twice.</li>
+                <li><strong>Search has no redundancy.</strong> Each index has one shard and no replicas. That's reasonable for a single node and not for anything more critical.</li>
+                <li><strong>Pages are passed between stages on local disk.</strong> One crawl has to stay on one machine, even though different crawls could run on different ones.</li>
+                <li><strong>A redesign can fail softly.</strong> If a site changes its markup, fields come back empty and the crawl can still finish as "completed". A discovery stage that runs without error but finds no URLs is recorded the same way. Catching that takes checks on the data, not just on the process.</li>
+            </ul>
+
+            <h2 id="future">Future improvements</h2>
+            <p>Most of these follow directly from the limitations:</p>
+            <ul>
+                <li>Give each document a stable ID built from site, URL and run, so repeated uploads overwrite instead of duplicating.</li>
+                <li>Track how often each field is filled per site, and alert when that rate, or the number of URLs found, drops against its own history.</li>
+                <li>Use the existing content-hash module inside the parsing stage, so unchanged pages can be skipped.</li>
+                <li>Move raw pages to shared object storage, so a crawl's stages no longer depend on one machine.</li>
+                <li>Build deeper trend and pricing analysis on top of the indexed data.</li>
+            </ul>
+        </section>
+
         <section class="viz-section fade-in-up">
             <h2 class="cs-section-title">Intelligence Output</h2>
             <p class="viz-intro">A sample from what the indexed data actually surfaces: pulled from a SARA crawl run across 6 e-commerce platforms and 11 fashion media sources, Mar 15 – Apr 22, 2026.</p>
@@ -336,6 +507,17 @@
                         <span class="viz-compare-sub">71M+ self-identified plus-size shoppers in India</span>
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <section class="more-writing" aria-labelledby="related-reading">
+            <h2 class="cs-section-title" id="related-reading">Related Reading</h2>
+            <div class="more-writing-list">
+                <a href="web-scraping-pipeline.html">Modular Web Scraping Pipeline</a>
+                <a href="what-ecommerce-data-taught-me.html">What Working With E-commerce Data Taught Me</a>
+                <a href="when-more-data-makes-a-product-worse.html">When More Data Makes a Product Worse</a>
+                <a href="playground/engineering/pipeline-visualizer/index.html">Pipeline Visualizer: how data moves through each stage</a>
+                <a href="playground/engineering/system-bottleneck-explorer/index.html">System Bottleneck Explorer: where a pipeline slows down</a>
             </div>
         </section>
 

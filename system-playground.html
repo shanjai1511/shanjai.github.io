@@ -40,10 +40,8 @@
     <meta name="twitter:description" content="An interactive walkthrough of a data intelligence pipeline and a simplified competitive-intelligence demo.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles/fonts.css">
     <link rel="stylesheet" href="styles/styles.css">
     <link rel="stylesheet" href="styles/cookie-consent.css">
     <link rel="stylesheet" href="styles/sticky-cta.css">
@@ -55,7 +53,7 @@
       "name": "System Playground",
       "url": "https://shanjai.in/system-playground.html",
       "description": "An interactive walkthrough of a data intelligence pipeline and a simplified competitive-intelligence demo.",
-      "author": { "@type": "Person", "name": "Shanjai R", "url": "https://shanjai.in/" }
+      "author": { "@type": "Person", "@id": "https://shanjai.in/#person", "name": "Shanjai R", "url": "https://shanjai.in/" }
     }
     </script>
     <script type="application/ld+json">
@@ -172,7 +170,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="sara.html"                 class="mobile-link mobile-link--sub">Hire a Data Scientist</a></li>

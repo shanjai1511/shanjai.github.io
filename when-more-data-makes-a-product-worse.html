@@ -19,7 +19,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>When More Data Makes a Product Worse | Shanjai R</title>
-    <meta name="description" content="Shanjai R on why collecting more data isn't automatically better data, and how unused fields quietly slow down the systems built around them." />
+    <meta name="description" content="Why collecting every available field makes data products slower, noisier and harder to trust, with a practical way to prioritise fields and remove the ones nobody uses.">
     <link rel="icon" href="assets/me/n.png">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
@@ -32,18 +32,16 @@
     <meta property="og:type"        content="article">
     <meta property="og:url"         content="https://shanjai.in/when-more-data-makes-a-product-worse.html">
     <meta property="og:title"       content="When More Data Makes a Product Worse">
-    <meta property="og:description" content="More data isn't automatically better data. Every additional field has a cost, and it should have to earn its place.">
+    <meta property="og:description" content="Why collecting every available field makes data products slower, noisier and harder to trust, with a practical way to prioritise fields and remove the ones nobody uses.">
     <meta property="og:image"       content="https://shanjai.in/assets/og-preview.png">
 
     <meta name="twitter:card"        content="summary_large_image">
     <meta name="twitter:title"       content="When More Data Makes a Product Worse">
-    <meta name="twitter:description" content="Every additional field creates processing, storage and interpretation costs. Data should earn its place.">
+    <meta name="twitter:description" content="Why collecting every available field makes data products slower, noisier and harder to trust, with a practical way to prioritise fields and remove the ones nobody uses.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles/fonts.css">
     <link rel="stylesheet" href="styles/styles.css">
     <link rel="stylesheet" href="styles/cookie-consent.css">
     <link rel="stylesheet" href="styles/sticky-cta.css">
@@ -53,10 +51,16 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "When More Data Makes a Product Worse",
-      "author": { "@type": "Person", "name": "Shanjai R", "url": "https://shanjai.in/" },
+      "description": "Why collecting every available field makes data products slower, noisier and harder to trust, with a practical way to prioritise fields and remove the ones nobody uses.",
+      "image": "https://shanjai.in/assets/og-preview.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://shanjai.in/#person",
+        "name": "Shanjai R",
+        "url": "https://shanjai.in/"
+      },
       "datePublished": "2026-08-16",
-      "dateModified": "2026-08-16",
-      "description": "More data isn't automatically better data. Every additional field has a cost, and it should have to earn its place.",
+      "dateModified": "2026-12-25",
       "mainEntityOfPage": "https://shanjai.in/when-more-data-makes-a-product-worse.html"
     }
     </script>
@@ -65,9 +69,24 @@
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://shanjai.in/" },
-        { "@type": "ListItem", "position": 2, "name": "Writing", "item": "https://shanjai.in/#posts" },
-        { "@type": "ListItem", "position": 3, "name": "When More Data Makes a Product Worse", "item": "https://shanjai.in/when-more-data-makes-a-product-worse.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanjai.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Thinking",
+          "item": "https://shanjai.in/thinking/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "When More Data Makes a Product Worse",
+          "item": "https://shanjai.in/when-more-data-makes-a-product-worse.html"
+        }
       ]
     }
     </script>
@@ -173,7 +192,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="sara.html"                 class="mobile-link mobile-link--sub">Hire a Data Scientist</a></li>
@@ -214,22 +233,66 @@
             <div class="cs-hero-meta">
                 <div class="cs-meta-item"><span class="cs-meta-k">Author</span><span class="cs-meta-v">Shanjai R</span></div>
                 <div class="cs-meta-item"><span class="cs-meta-k">Published</span><span class="cs-meta-v">Aug 2026</span></div>
+                <div class="cs-meta-item"><span class="cs-meta-k">Updated</span><span class="cs-meta-v">Dec 2026</span></div>
                 <div class="cs-meta-item"><span class="cs-meta-k">Read</span><span class="cs-meta-v">4 min</span></div>
-                
             </div>
         </section>
 
-        <section class="cs-narrative fade-in-up">
+        <section class="cs-narrative longform">
             <p>"Collect everything, decide later" sounds safe. In practice, I've found it's one of the more expensive defaults a data product can adopt, because every field collected "just in case" keeps costing something long after the case never arrives.</p>
 
             <h2>The cost that doesn't show up on a dashboard</h2>
             <p>More fields mean more to crawl, more to validate, more edge cases in QA, and more surface area for something to break quietly. None of that shows up as a single line item: it shows up as a pipeline that's slower to change, harder to reason about, and more expensive to keep healthy, for the benefit of data that never gets used. I wrote more about this specific pattern in <a href="the-most-expensive-data.html">the most expensive data is the data that changes nothing</a>.</p>
+            <p>Consider what a single extra field commits you to. Say a product feed adds "delivery estimate". Someone has to work out where it appears on each site, handle the pages where it depends on location, decide whether "Tomorrow" and "1 day" are the same value, define what counts as valid, and investigate every time it goes empty. That work repeats for each site and returns whenever a layout changes. The field took an afternoon to add and has no natural end date.</p>
+            <p>Machine learning teams have a name for a close relative of this problem. The paper <a href="https://papers.nips.cc/paper_files/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html" target="_blank" rel="noopener">Hidden Technical Debt in Machine Learning Systems</a> describes data dependencies as a source of debt, including underutilised ones: inputs that add little value but can still break the system when they change.</p>
+
+            <h2>How extra data makes the product itself worse</h2>
+            <p>Unused data doesn't just cost engineering time. It makes the product itself harder to use: more fields to filter through, more noise around the signal that actually matters. There are three common ways this happens.</p>
+            <h3>Important errors get lost among unimportant ones</h3>
+            <p>If QA reports 200 issues and 150 concern fields nobody uses, the other 50 wait their turn. Quality drops where it matters while the team is busier than ever. I've described a version of this in <a href="failure-to-learning.html">when data quality became a prioritization problem</a>.</p>
+            <h3>Similar fields give different answers</h3>
+            <p>A dataset with "price", "selling price", "offer price" and "final price" has four ways to answer one question. Two analysts will choose differently, and the meeting becomes a discussion about whose number is right.</p>
+            <h3>Users can't tell what you stand behind</h3>
+            <p>When a well-checked field sits beside a half-filled one with the same formatting, users have to find the difference themselves, usually by being wrong once. After that they doubt both.</p>
 
             <h2>Relevance over volume</h2>
             <p>The useful question isn't "can we collect this," it's "does this earn its place." That's one of the principles I return to often: the objective isn't maximum collection, it's maximum usefulness, covered as one of <a href="philosophy.html">six principles behind how I think about systems</a>. In practice this has meant categorizing data by relevance and business priority rather than treating every available field as equally worth collecting, which is exactly the shift described in the <a href="impact.html">Too Much Data &rarr; Less Noise</a> case.</p>
+            <p>The categories I've used are P0, P1, P2, on-demand and not useful. What makes them work is attaching different treatment to each:</p>
+            <div class="lf-table"><table>
+                <caption>One way to turn field priority into different treatment</caption>
+                <thead><tr><th scope="col">Priority</th><th scope="col">Meaning</th><th scope="col">Treatment</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">P0</th><td>A decision depends on it</td><td>Validated on every run; a failure holds the delivery</td></tr>
+                    <tr><th scope="row">P1</th><td>Supports a decision</td><td>Monitored; fixed within the normal cycle</td></tr>
+                    <tr><th scope="row">P2</th><td>Useful background</td><td>Collected if cheap; checked by sampling</td></tr>
+                    <tr><th scope="row">On demand</th><td>Needed for occasional questions</td><td>Collected when someone asks</td></tr>
+                    <tr><th scope="row">Not useful</th><td>No known use</td><td>Not collected</td></tr>
+                </tbody>
+            </table></div>
 
-            <h2>A worse product, not just a slower one</h2>
-            <p>Unused data doesn't just cost engineering time. It makes the product itself harder to use: more fields to filter through, more noise around the signal that actually matters. Reducing what gets collected, done deliberately, is often the highest-leverage change available, and it's frequently more valuable than adding another feature on top of an already-cluttered dataset.</p>
+            <h2>When collecting more is the right call</h2>
+            <p>There's a fair argument on the other side. Some data can't be recovered later. If you didn't record a competitor's price in March, you can't go back for it in June. Historical depth is often what makes analysis possible, and nobody can predict every future question.</p>
+            <p>The answer is to separate <em>keeping</em> from <em>supporting</em>. Storing the raw page is cheap and preserves the option to extract a field later. Extracting, validating, documenting and displaying that field is the expensive part. Keep raw data generously, within legal and privacy limits, and be strict about what you promote into the product. That's one reason <a href="sara.html#indexing">SARA saves raw HTML before parsing it</a>.</p>
+
+            <h2>How to remove a field safely</h2>
+            <ol>
+                <li><strong>Check usage.</strong> Look at queries, exports and dashboard filters, then ask the people who receive the data.</li>
+                <li><strong>Name the decision.</strong> If someone defends a field, ask what they last did with it.</li>
+                <li><strong>Announce and hide.</strong> Remove it from the default view first and keep collecting it for one cycle.</li>
+                <li><strong>Stop collecting.</strong> If nobody noticed, remove the extraction and its validation rules together.</li>
+                <li><strong>Write down why.</strong> Otherwise the same field will be proposed again next year.</li>
+            </ol>
+            <p>Reducing what gets collected, done deliberately, is often the highest-leverage change available, and it's frequently more valuable than adding another feature on top of an already-cluttered dataset.</p>
+        </section>
+
+        <section class="more-writing" aria-labelledby="related-reading">
+            <h2 class="cs-section-title" id="related-reading">Related Reading</h2>
+            <div class="more-writing-list">
+                <a href="the-most-expensive-data.html">The Most Expensive Data Is the Data That Changes Nothing</a>
+                <a href="why-dashboards-fail.html">Why Business Intelligence Dashboards Fail</a>
+                <a href="sara.html">SARA: Scalable Automated Retrieval Architecture</a>
+                <a href="playground/data-quality/quality-checker/index.html">Data Quality Checker: score a dataset</a>
+            </div>
         </section>
 
         <section class="cs-cta fade-in-up">

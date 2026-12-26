@@ -18,8 +18,8 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>How I Think | Shanjai R</title>
-    <meta name="description" content="Writing on engineering, data, decision-making and the systems around us, by Shanjai R." />
+    <title>Essays on Data Engineering, BI &amp; Decision Systems | Shanjai R</title>
+    <meta name="description" content="Essays, case studies and experiments by Shanjai R on data engineering, business intelligence, organisational knowledge and product matching, grouped by topic.">
     <link rel="icon" href="../assets/me/n.png">
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
@@ -32,21 +32,54 @@
     <meta property="og:type"        content="website">
     <meta property="og:url"         content="https://shanjai.in/thinking/">
     <meta property="og:title"       content="How I Think">
-    <meta property="og:description" content="Writing on engineering, data, decision-making and the systems around us.">
+    <meta property="og:description" content="Essays, case studies and experiments on data engineering, business intelligence, organisations and applied research.">
     <meta property="og:image"       content="https://shanjai.in/assets/og-preview.png">
 
     <meta name="twitter:card"        content="summary_large_image">
     <meta name="twitter:title"       content="How I Think">
-    <meta name="twitter:description" content="Writing on engineering, data, decision-making and the systems around us.">
+    <meta name="twitter:description" content="Essays, case studies and experiments on data engineering, business intelligence, organisations and applied research.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../styles/fonts.css">
     <link rel="stylesheet" href="../styles/styles.css">
     <link rel="stylesheet" href="../styles/cookie-consent.css">
     <link rel="stylesheet" href="../styles/sticky-cta.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanjai.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Thinking",
+          "item": "https://shanjai.in/thinking/"
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "url": "https://shanjai.in/thinking/",
+      "name": "How I Think",
+      "description": "Essays, case studies and experiments on data engineering, business intelligence, organisations and applied research.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://shanjai.in/#person",
+        "name": "Shanjai R",
+        "url": "https://shanjai.in/"
+      }
+    }
+    </script>
 </head>
 
 <body>
@@ -150,7 +183,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="../projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="../about/index.html"      class="mobile-link">About</a></li>
@@ -174,45 +207,140 @@
             <h1>How I Think</h1>
             <p class="cs-hero-lede">I write about engineering, data, decision-making and the systems around us.</p>
             <p class="ph-intro" style="margin-top:1rem; font-style:normal;">Most of these ideas come from noticing something while working: a process that's unnecessarily slow, a problem that looks technical but is actually about requirements, or data that exists but doesn't change a decision.</p>
+            <nav class="lf-toc" aria-label="Topics">
+                <a href="#data-engineering">Data Engineering &amp; Infrastructure</a>
+                <a href="#decision-systems">Business Intelligence &amp; Decision Systems</a>
+                <a href="#organisational-thinking">Technology &amp; Organisational Thinking</a>
+                <a href="#experiments">Technical Experiments &amp; Research</a>
+            </nav>
         </section>
 
-        <section class="fade-in-up">
-            <h2 class="cs-section-title">Data</h2>
+        <section class="pillar" id="data-engineering">
+            <h2 class="cs-section-title">Data Engineering &amp; Infrastructure</h2>
+            <p class="viz-intro">Collecting data from sources you don't control, and keeping it reliable as the number of sources grows.</p>
             <div class="pub-grid">
+                <a href="../sara.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Architecture</span></div>
+                    <h3>SARA: Web Data Extraction Architecture</h3>
+                    <p>Queues, workers and failure handling across 22 fashion and media sites.</p>
+                    <div class="pub-footer"><span class="pub-journal">Case study</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <a href="../web-scraping-pipeline.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Pipelines</span></div>
+                    <h3>Modular Web Scraping Pipeline</h3>
+                    <p>Why a new source should be a configuration change, not a new program.</p>
+                    <div class="pub-footer"><span class="pub-journal">Case study</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <a href="../what-ecommerce-data-taught-me.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Reliability</span></div>
+                    <h3>What Working With E-commerce Data Taught Me</h3>
+                    <p>The practical lessons underneath the projects on this site.</p>
+                    <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <a href="https://www.linkedin.com/pulse/watchtower-without-watchman-just-architecture-shanjai-r-mu8ec/" target="_blank" rel="noopener noreferrer" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Monitoring</span></div>
+                    <h3>A Watchtower Without a Watchman Is Just Architecture</h3>
+                    <p>A dashboard is only useful if someone is watching it.</p>
+                    <div class="pub-footer"><span class="pub-journal">LinkedIn</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <a href="https://www.linkedin.com/pulse/security-living-inside-iron-dome-shanjai-r-ssydc/" target="_blank" rel="noopener noreferrer" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Resilience</span></div>
+                    <h3>Security Is Not Living Inside an Iron Dome</h3>
+                    <p>Real resilience is built, not bolted on.</p>
+                    <div class="pub-footer"><span class="pub-journal">LinkedIn</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <!-- pillar:data-engineering -->
+            </div>
+        </section>
+
+        <section class="pillar" id="decision-systems">
+            <h2 class="cs-section-title">Business Intelligence &amp; Decision Systems</h2>
+            <p class="viz-intro">What has to happen between a correct number and a better decision.</p>
+            <div class="pub-grid">
+                <a href="../why-dashboards-fail.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Dashboards</span></div>
+                    <h3>Why Business Intelligence Dashboards Fail</h3>
+                    <p>A dashboard can be technically accurate and still fail to answer the question someone actually has.</p>
+                    <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <a href="../knowledge-that-moves-decisions.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Decisions</span></div>
+                    <h3>Knowledge That Moves Decisions Is More Valuable Than Knowledge Alone</h3>
+                    <p>Information becomes valuable when it changes what someone understands, decides or does.</p>
+                    <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
                 <a href="../the-most-expensive-data.html" class="glass-card pub-card">
-                    <div class="pub-top"><span class="pub-badge">Data</span></div>
+                    <div class="pub-top"><span class="pub-badge">Data quality</span></div>
                     <h3>The Most Expensive Data Is the Data That Changes Nothing</h3>
                     <p>Collecting data is easy compared with deciding what the data should actually change.</p>
                     <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
                 </a>
-                <a href="../why-dashboards-fail.html" class="glass-card pub-card">
-                    <div class="pub-top"><span class="pub-badge">Data</span></div>
-                    <h3>Why Dashboards Fail Even When the Data Is Correct</h3>
-                    <p>A dashboard can be technically accurate and still fail to answer the question someone actually has.</p>
-                    <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
-                </a>
                 <a href="../when-more-data-makes-a-product-worse.html" class="glass-card pub-card">
-                    <div class="pub-top"><span class="pub-badge">Data</span></div>
+                    <div class="pub-top"><span class="pub-badge">Data quality</span></div>
                     <h3>When More Data Makes a Product Worse</h3>
                     <p>More fields, more metrics and more signals aren't automatically an improvement.</p>
                     <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
                 </a>
+                <a href="../competitor-intelligence.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">E-commerce</span></div>
+                    <h3>Competitor Intelligence Engine</h3>
+                    <p>Watching competitor prices and assortment continuously instead of occasionally.</p>
+                    <div class="pub-footer"><span class="pub-journal">Case study</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <a href="../price-intelligence.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">E-commerce</span></div>
+                    <h3>Price Intelligence &amp; Revenue Leakage</h3>
+                    <p>Alerts a revenue team trusts enough to act on.</p>
+                    <div class="pub-footer"><span class="pub-journal">Case study</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <a href="../search-intelligence.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">E-commerce</span></div>
+                    <h3>Search Intelligence &amp; Brand Visibility</h3>
+                    <p>Turning &ldquo;we should rank higher&rdquo; into something you can measure over time.</p>
+                    <div class="pub-footer"><span class="pub-journal">Case study</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <!-- pillar:decision-systems -->
             </div>
         </section>
 
-        <section class="fade-in-up">
-            <h2 class="cs-section-title">Systems</h2>
+        <section class="pillar" id="organisational-thinking">
+            <h2 class="cs-section-title">Technology &amp; Organisational Thinking</h2>
+            <p class="viz-intro">Why systems exist, who understands them, and what happens when that knowledge moves on.</p>
             <div class="pub-grid">
+                <a href="../hidden-cost-of-losing-organizational-knowledge.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Knowledge</span></div>
+                    <h3>The Hidden Cost of Losing Organizational Knowledge</h3>
+                    <p>Knowing how something works is useful. Knowing why it works that way is leverage.</p>
+                    <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <a href="https://www.linkedin.com/pulse/person-who-knows-how-company-works-has-more-leverage-than-shanjai-r-lrc4c/" target="_blank" rel="noopener noreferrer" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Leadership</span></div>
+                    <h3>The Person Who Knows How the Company Works Has More Leverage Than the Person Who Knows the Most</h3>
+                    <p>Code tells you what. Organizational knowledge tells you why.</p>
+                    <div class="pub-footer"><span class="pub-journal">LinkedIn</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <a href="../philosophy.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Principles</span></div>
+                    <h3>How I Think About Systems</h3>
+                    <p>Six principles, starting with the decision and not the dataset.</p>
+                    <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <a href="../impact.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Ownership</span></div>
+                    <h3>What Changed Because I Worked On It</h3>
+                    <p>Measuring engineering by what became clearer, faster or more useful.</p>
+                    <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
                 <a href="../what-i-notice-that-others-miss.html" class="glass-card pub-card">
                     <div class="pub-top"><span class="pub-badge">Systems</span></div>
                     <h3>What I Notice That Others Miss</h3>
                     <p>A system doesn't stop at the boundary of your repository or your team.</p>
                     <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
                 </a>
-                <a href="../hidden-cost-of-losing-organizational-knowledge.html" class="glass-card pub-card">
-                    <div class="pub-top"><span class="pub-badge">Systems</span></div>
-                    <h3>The Hidden Cost of Losing Organizational Knowledge</h3>
-                    <p>Knowing how something works is useful. Knowing why it works that way is leverage.</p>
+                <a href="../failure-to-learning.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Learning</span></div>
+                    <h3>Failure &rarr; Learning</h3>
+                    <p>What a few real mistakes actually taught me, without the polish.</p>
                     <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
                 </a>
                 <a href="../thinking-and-systems.html" class="glass-card pub-card">
@@ -221,72 +349,57 @@
                     <p>How I approach a system before I touch a line of its code.</p>
                     <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
                 </a>
-                <a href="../system-playground.html" class="glass-card pub-card">
-                    <div class="pub-top"><span class="pub-badge">Systems</span></div>
-                    <h3>System Playground</h3>
-                    <p>An interactive look at how one of these pipelines actually behaves stage by stage.</p>
-                    <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
-                </a>
-                <a href="https://www.linkedin.com/pulse/watchtower-without-watchman-just-architecture-shanjai-r-mu8ec/" target="_blank" rel="noopener noreferrer" class="glass-card pub-card">
-                    <div class="pub-top"><span class="pub-badge">Systems</span></div>
-                    <h3>A Watchtower Without a Watchman Is Just Architecture</h3>
-                    <p>A dashboard is only useful if someone is watching it.</p>
-                    <div class="pub-footer"><span class="pub-journal">LinkedIn</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
-                </a>
-                <a href="https://www.linkedin.com/pulse/security-living-inside-iron-dome-shanjai-r-ssydc/" target="_blank" rel="noopener noreferrer" class="glass-card pub-card">
-                    <div class="pub-top"><span class="pub-badge">Systems</span></div>
-                    <h3>Security Is Not Living Inside an Iron Dome</h3>
-                    <p>Real resilience is built, not bolted on.</p>
-                    <div class="pub-footer"><span class="pub-journal">LinkedIn</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
-                </a>
-            </div>
-        </section>
-
-        <section class="fade-in-up">
-            <h2 class="cs-section-title">Decision-Making</h2>
-            <div class="pub-grid">
-                <a href="../knowledge-that-moves-decisions.html" class="glass-card pub-card">
-                    <div class="pub-top"><span class="pub-badge">Decision-Making</span></div>
-                    <h3>Knowledge That Moves Decisions Is More Valuable Than Knowledge Alone</h3>
-                    <p>Information becomes valuable when it changes what someone understands, decides or does.</p>
-                    <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
-                </a>
-            </div>
-        </section>
-
-        <section class="fade-in-up">
-            <h2 class="cs-section-title">Leadership &amp; Team Dynamics</h2>
-            <div class="pub-grid">
-                <a href="https://www.linkedin.com/pulse/person-who-knows-how-company-works-has-more-leverage-than-shanjai-r-lrc4c/" target="_blank" rel="noopener noreferrer" class="glass-card pub-card">
-                    <div class="pub-top"><span class="pub-badge">Leadership</span></div>
-                    <h3>The Person Who Knows How the Company Works Has More Leverage Than the Person Who Knows the Most</h3>
-                    <p>Code tells you what. Organizational knowledge tells you why.</p>
-                    <div class="pub-footer"><span class="pub-journal">LinkedIn</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
-                </a>
-            </div>
-        </section>
-
-        <section class="fade-in-up">
-            <h2 class="cs-section-title">Career &amp; Learning</h2>
-            <div class="pub-grid">
-                <a href="../failure-to-learning.html" class="glass-card pub-card">
-                    <div class="pub-top"><span class="pub-badge">Career</span></div>
-                    <h3>Failure &rarr; Learning</h3>
-                    <p>What a few real mistakes actually taught me, without the polish.</p>
-                    <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
-                </a>
-                <a href="../what-ecommerce-data-taught-me.html" class="glass-card pub-card">
-                    <div class="pub-top"><span class="pub-badge">Career</span></div>
-                    <h3>What Working With E-commerce Data Taught Me</h3>
-                    <p>The practical lessons underneath the projects on this site.</p>
-                    <div class="pub-footer"><span class="pub-journal">Journal</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
-                </a>
                 <a href="https://www.linkedin.com/pulse/art-poking-around-how-curiosity-made-me-better-engineer-shanjai-r-xxylc/" target="_blank" rel="noopener noreferrer" class="glass-card pub-card">
                     <div class="pub-top"><span class="pub-badge">Career</span></div>
                     <h3>The Art of Poking Around: How Curiosity Made Me a Better Engineer</h3>
                     <p>Curiosity beyond the assigned ticket, and what it surfaced.</p>
                     <div class="pub-footer"><span class="pub-journal">LinkedIn</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
                 </a>
+                <!-- pillar:organisational-thinking -->
+            </div>
+        </section>
+
+        <section class="pillar" id="experiments">
+            <h2 class="cs-section-title">Technical Experiments &amp; Research</h2>
+            <p class="viz-intro">Matching, similarity, anomalies and prediction, with tools you can try in the browser.</p>
+            <div class="pub-grid">
+                <a href="../product-matching.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Matching</span></div>
+                    <h3>E-commerce Product Matching</h3>
+                    <p>How to decide whether two listings are the same product, and when to say you can't tell.</p>
+                    <div class="pub-footer"><span class="pub-journal">Case study</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <a href="../playground/ai/similarity-explorer/index.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Similarity</span></div>
+                    <h3>Similarity Explorer</h3>
+                    <p>See which signals make two products look alike.</p>
+                    <div class="pub-footer"><span class="pub-journal">Interactive</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <a href="../playground/data-quality/outlier-detective/index.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Anomaly detection</span></div>
+                    <h3>Outlier Detective</h3>
+                    <p>Find unusual values in a column and decide whether they matter.</p>
+                    <div class="pub-footer"><span class="pub-journal">Interactive</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <a href="../playground/ai/prediction-playground/index.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Machine learning</span></div>
+                    <h3>Prediction Playground</h3>
+                    <p>A small model you can adjust and watch respond.</p>
+                    <div class="pub-footer"><span class="pub-journal">Interactive</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <a href="../system-playground.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Systems</span></div>
+                    <h3>System Playground</h3>
+                    <p>An interactive look at how one of these pipelines actually behaves stage by stage.</p>
+                    <div class="pub-footer"><span class="pub-journal">Interactive</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <a href="../lab/index.html" class="glass-card pub-card">
+                    <div class="pub-top"><span class="pub-badge">Open questions</span></div>
+                    <h3>The Lab</h3>
+                    <p>What I'm still exploring. Nothing there is a finished result.</p>
+                    <div class="pub-footer"><span class="pub-journal">Notes</span><span class="pub-arrow"><i class="lni lni-arrow-right"></i></span></div>
+                </a>
+                <!-- pillar:experiments -->
             </div>
         </section>
 

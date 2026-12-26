@@ -40,10 +40,8 @@
     <meta name="twitter:description" content="Move a threshold and watch accuracy, precision and recall trade off in real time: an interactive demo.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="../../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../../styles/fonts.css">
     <link rel="stylesheet" href="../../../styles/styles.css">
     <link rel="stylesheet" href="../../../styles/cookie-consent.css">
     <link rel="stylesheet" href="../../../styles/sticky-cta.css">
@@ -68,6 +66,38 @@
         "name": "Shanjai R",
         "url": "https://shanjai.in/"
       }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanjai.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Playground",
+          "item": "https://shanjai.in/playground/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI & Machine Learning",
+          "item": "https://shanjai.in/playground/ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Classification Playground",
+          "item": "https://shanjai.in/playground/ai/classification-playground/"
+        }
+      ]
     }
     </script>
 </head>
@@ -173,7 +203,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="../../../projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="../../../about/index.html"      class="mobile-link">About</a></li>
@@ -263,7 +293,7 @@
                         <span class="pg-slider-name">Predict "high demand" if price is below</span>
                         <span class="pg-slider-val" id="pgThresholdVal">–</span>
                     </div>
-                    <input type="range" class="pg-slider" id="pgThreshold" min="899" max="6599" step="100" value="3500">
+                    <input type="range" aria-label="Predict &quot;high demand&quot; if price is below" class="pg-slider" id="pgThreshold" min="899" max="6599" step="100" value="3500">
                 </div>
                 <div class="pg-strip" id="pgClassStrip" role="img" aria-label="Price values colored by actual demand label"></div>
                 <div class="pg-legend">

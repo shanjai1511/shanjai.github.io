@@ -40,10 +40,8 @@
     <meta name="twitter:description" content="Four short case studies in measuring engineering work by outcome, not output.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles/fonts.css">
     <link rel="stylesheet" href="styles/styles.css">
     <link rel="stylesheet" href="styles/cookie-consent.css">
     <link rel="stylesheet" href="styles/sticky-cta.css">
@@ -53,8 +51,35 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "What Changed Because I Worked On It",
-      "author": { "@type": "Person", "name": "Shanjai R", "url": "https://shanjai.in/" },
+      "image": "https://shanjai.in/assets/og-preview.png",
+      "author": { "@type": "Person", "@id": "https://shanjai.in/#person", "name": "Shanjai R", "url": "https://shanjai.in/" },
       "description": "I don't measure my work by what I built. I measure it by what became clearer, faster, or more useful because I built it."
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanjai.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Thinking",
+          "item": "https://shanjai.in/thinking/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Changed Because I Worked On It",
+          "item": "https://shanjai.in/impact.html"
+        }
+      ]
     }
     </script>
 </head>
@@ -160,7 +185,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="sara.html"                 class="mobile-link mobile-link--sub">Hire a Data Scientist</a></li>
@@ -355,6 +380,16 @@
                         <p>Investigated recurring data-quality issues and separated technically detectable fields from information that actually mattered to the client: see the <a href="web-scraping-pipeline.html">full case study</a>.</p>
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <section class="more-writing" aria-labelledby="related-reading">
+            <h2 class="cs-section-title" id="related-reading">Related Reading</h2>
+            <div class="more-writing-list">
+                <a href="search-intelligence.html">Search Intelligence &amp; Brand Visibility Analytics</a>
+                <a href="why-dashboards-fail.html">Why Business Intelligence Dashboards Fail</a>
+                <a href="when-more-data-makes-a-product-worse.html">When More Data Makes a Product Worse</a>
+                <a href="philosophy.html">How I Think About Systems</a>
             </div>
         </section>
 

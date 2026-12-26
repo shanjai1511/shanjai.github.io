@@ -40,10 +40,8 @@
     <meta name="twitter:description" content="Find potential pricing violations across marketplaces: an interactive, client-side demo.">
     <meta name="twitter:image"       content="https://shanjai.in/assets/og-preview.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css">
+    <link rel="preload" href="../../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../../styles/fonts.css">
     <link rel="stylesheet" href="../../../styles/styles.css">
     <link rel="stylesheet" href="../../../styles/cookie-consent.css">
     <link rel="stylesheet" href="../../../styles/sticky-cta.css">
@@ -68,6 +66,38 @@
         "name": "Shanjai R",
         "url": "https://shanjai.in/"
       }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanjai.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Playground",
+          "item": "https://shanjai.in/playground/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "E-commerce Intelligence",
+          "item": "https://shanjai.in/playground/ecommerce/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Price Violation Detector",
+          "item": "https://shanjai.in/playground/ecommerce/price-violation-detector/"
+        }
+      ]
     }
     </script>
 </head>
@@ -173,7 +203,7 @@
     </nav>
 
     <div class="mobile-overlay" id="mobileOverlay"></div>
-    <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile">
         <ul>
             <li><a href="../../../projects/index.html" class="mobile-link">Start Here</a></li>
             <li><a href="../../../about/index.html"      class="mobile-link">About</a></li>
@@ -267,7 +297,7 @@
 
             <div class="glass-card pg-panel">
                 <p class="viz-card-title" style="margin-bottom:1rem;">Marketplace Listings</p>
-                <div class="pg-result-list" id="pgResultList" role="list" aria-live="polite"></div>
+                <div class="pg-result-list" id="pgResultList" aria-live="polite"></div>
             </div>
         </section>
 
@@ -364,10 +394,9 @@
                 const row = document.createElement('button');
                 row.type = 'button';
                 row.className = 'pg-result-row';
-                row.setAttribute('role', 'listitem');
                 row.innerHTML = `
                     <span class="pg-result-name">${PG.esc(listing.product)} &middot; ${PG.esc(listing.marketplace)}</span>
-                    <span class="pg-badge ${v.isViolation ? 'pg-badge--soon' : 'pg-badge--live'}" style="${v.isViolation ? 'color:var(--viz-critical);background:rgba(208,59,59,0.1);border-color:rgba(208,59,59,0.3);' : ''}">${v.isViolation ? 'Potential Violation' : 'OK'}</span>
+                    <span class="pg-badge ${v.isViolation ? 'pg-badge--soon' : 'pg-badge--live'}" style="${v.isViolation ? 'color:var(--viz-critical-text);background:rgba(208,59,59,0.1);border-color:rgba(208,59,59,0.3);' : ''}">${v.isViolation ? 'Potential Violation' : 'OK'}</span>
                     <span class="pg-result-score">₹${listing.sellingPrice}</span>
                 `;
                 row.addEventListener('click', () => toggleDetail(row, listing, v));
